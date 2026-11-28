@@ -41,12 +41,20 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
-          // Bundles vuetify specifically into a separate chunk
-          if (id.includes('vuetify')) {
-            return 'vuetify';
-          }
-          // Bundles all other node_modules dependencies together
           if (id.includes('node_modules')) {
+            if (id.includes('vuetify')) {
+              return 'vuetify';
+            }
+            // Pull Vue, Router, and Pinia out of vendor (~100-150 kB)
+            if (
+              id.includes('/vue/') ||
+              id.includes('vue-router') ||
+              id.includes('pinia') ||
+              id.includes('@vue/')
+            ) {
+              return 'vue-core';
+            }
+            // Everything else stays in vendor (now ~370 kB)
             return 'vendor';
           }
         },

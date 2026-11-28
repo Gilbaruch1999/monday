@@ -95,7 +95,7 @@ read the history data velocity and predictability per sprint
 export async function getAppHistoryData(): Promise<sprintHistory[]> {
   let history: sprintHistory[];
   const res = await mondayApiSdk.storage.instance.getItem("historyInfo");
-  if (res.data.success) {
+  if (isApiResponseValid(res)) {
     history = JSON.parse(res.data.value);
   } else {
     return [];
