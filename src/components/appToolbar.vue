@@ -49,13 +49,10 @@
 
 <script setup lang='ts'>
 
-import type { sprintHistory } from '@/utils/historyData'
-import type { MondayClientSdk } from 'monday-sdk-js'
 
-import { inject, onMounted, ref, type Ref } from 'vue'
+import { onMounted, ref, type Ref } from 'vue'
 import { initFieldsMap } from '@/custom/fields'
 import { isDoneState } from '@/custom/states'
-import { getMondayDummyHistory  } from '@/monday/mondayDummyStorage'
 import router from '@/router'
 import { useUsersData } from '@/stores/usersData'
 import { appContext, boardConfig } from '@/utils/boardCfg'
@@ -64,16 +61,11 @@ import { Sprint } from '@/utils/sprintInfo'
 import { userData } from '@/utils/users'
 import { getDaysdiff } from '@/utils/utils'
 import { useSprintData } from '../stores/sprintData'
-import { getAppContext, getAppUserList, getBoardConfiguration, getItemsFromApp, getSprintConfiguration } from '@/custom/getInfoFromApp'
-
-const mondayapi = inject('monday') as MondayClientSdk
+import { getAppContext, getAppHistoryData, getAppUserList, getBoardConfiguration, getItemsFromApp, getSprintConfiguration } from '@/custom/getInfoFromApp'
 const userStore = useUsersData()
-const getFromDummy = ref(false)
 const toolbarTitle = ref('')
 const bconfig: Ref<boardConfig> = ref(new boardConfig())
-
 let curSprint: Sprint = new Sprint()
-
 const itemsList: Ref<boardItem[]> = ref([])
 const sprintDataStore = useSprintData()
 const usersList: Ref<userData[]> = ref([])
@@ -83,7 +75,8 @@ const vBtnClass = 'mt-6 text-title-medium font-weight-bold'
 onMounted(async () => {
 
   await initFieldsMap()
-  await getHistoryData()
+  const historyData = await getAppHistoryData()
+  sprintDataStore.setHistory(historyData)
   const appContextInfo = await getAppContext()
   usersList.value =  await getAppUserList()
   const sprints = await getSprintConfiguration(appContextInfo)
@@ -121,42 +114,6 @@ async function getAllSprintItems(SprintInfo : Sprint )
   updateLevel('Feature')
   sprintDataStore.setsprintData(itemsList.value)
 
-}
-
-// todo check if it works and remove
-async function getHistoryData() {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  let tmp: any
-  let history: sprintHistory[]
-  if (getFromDummy.value) {
-    tmp = JSON.parse(getMondayDummyHistory())
-    history = tmp as sprintHistory[]
-    sprintDataStore.setHistory(history)
-  } else {
-    const res1 = await mondayapi.storage.instance.getItem('historyInfo')
-    history = JSON.parse(res1.data.value)
-    // console.log("History from storage  " + JSON.stringify(history))
-    if (res1.data.value == null) {
-      const tmphistory: sprintHistory[] = [
-        { sprint: 'Sprint 35', velocity: 37, normVelocity: 37, predictability: 61 },
-        { sprint: 'Sprint 36', velocity: 55, normVelocity: 55, predictability: 71 },
-        { sprint: 'Sprint 37', velocity: 48, normVelocity: 48, predictability: 70 },
-        { sprint: 'Sprint 38', velocity: 30, normVelocity: 30, predictability: 64 },
-        { sprint: 'Sprint 39', velocity: 44, normVelocity: 44, predictability: 86 },
-        { sprint: 'Sprint 40', velocity: 39, normVelocity: 39, predictability: 91 },
-        { sprint: 'Sprint 41', velocity: 38, normVelocity: 38, predictability: 100 },
-        { sprint: 'Sprint 42', velocity: 42, normVelocity: 42, predictability: 70 },
-        { sprint: 'Sprint 43', velocity: 32, normVelocity: 32, predictability: 64 },
-        { sprint: 'Sprint 44', velocity: 51, normVelocity: 51, predictability: 78 },
-        { sprint: 'Sprint 45', velocity: 35, normVelocity: 35, predictability: 100 },
-        { sprint: 'Sprint 46', velocity: 35, normVelocity: 35, predictability: 72 },
-
-      ]
-      sprintDataStore.setHistory(tmphistory)
-    } else {
-      sprintDataStore.setHistory(history)
-    }
-  }
 }
 
 function findCurrentSprint(): Sprint {

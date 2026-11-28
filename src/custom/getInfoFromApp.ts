@@ -36,7 +36,7 @@ export async function getItemsFromApp(curSprint: Sprint): Promise<boardItem[]> {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const idsdata: any = await apiClient.request(qstr);
 
- // console.log("return from API get items from group " + JSON.stringify(idsdata));
+  // console.log("return from API get items from group " + JSON.stringify(idsdata));
   try {
     itemIds = idsdata.data.data.boards[0].items_page.items.map(
       (x: { id: string }) => x.id,
@@ -92,7 +92,7 @@ export async function getItemsFromApp(curSprint: Sprint): Promise<boardItem[]> {
 read the history data velocity and predictability per sprint
 */
 
-export async function getHistoryData(): Promise<sprintHistory[]> {
+export async function getAppHistoryData(): Promise<sprintHistory[]> {
   let history: sprintHistory[];
   const res = await mondayApiSdk.storage.instance.getItem("historyInfo");
   if (res.data.success) {
@@ -225,13 +225,12 @@ export async function getSprintConfiguration(
         const title = group.title;
         const index = ret_val.findIndex((x) => x.groupid == id);
         if (index == -1) {
-
           const newSprint: Sprint = new Sprint();
           newSprint.boardid = context.boardId.toString();
           newSprint.groupid = id;
           newSprint.orgName = title;
           newSprint.name = title;
-          console.log("Found new sprint !!!!!! " + JSON.stringify(newSprint))
+          console.log("Found new sprint !!!!!! " + JSON.stringify(newSprint));
           ret_val.push(newSprint);
         }
       });
@@ -243,7 +242,6 @@ export async function getSprintConfiguration(
   return ret_val;
 }
 
-
 export async function getBoardConfiguration(
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   context: appContext,
@@ -251,13 +249,11 @@ export async function getBoardConfiguration(
   const ret_val: boardConfig = new boardConfig();
 
   const res = await mondayApiSdk.storage.instance.getItem("boardConfig");
- // console.log( "storage result from get board config api " + JSON.stringify(res));
+  // console.log( "storage result from get board config api " + JSON.stringify(res));
   if (isApiResponseValid(res)) {
     ret_val.createBoardConfigFromStorage(res.data.value);
-  }
-  else
-  {
-    ret_val.displayName = "test 1"
+  } else {
+    ret_val.displayName = "test 1";
   }
   //console.log("Board configuration " + JSON.stringify(ret_val))
   return ret_val;
