@@ -40,7 +40,7 @@
     </v-menu>
 
     <v-avatar class="mt-6" size="36px">
-      <v-img alt="Avatar" :src="currentUser.image_link"  />
+      <v-img alt="Avatar" :src="currentUser.image_link" />
 
     </v-avatar>
   </v-toolbar>
@@ -56,12 +56,13 @@ import { isDoneState } from '@/custom/states'
 import router from '@/router'
 import { useUsersData } from '@/stores/usersData'
 import { appContext, boardConfig } from '@/utils/boardCfg'
-import { boardItem, PlanningErrorsIndex } from '@/utils/boarditem'
+import { boardItem } from '@/utils/boarditem'
 import { Sprint } from '@/utils/sprintInfo'
 import { userData } from '@/utils/users'
 import { getDaysdiff } from '@/utils/utils'
 import { useSprintData } from '../stores/sprintData'
 import { getAppContext, getAppHistoryData, getAppUserList, getBoardConfiguration, getItemsFromApp, getSprintConfiguration } from '@/custom/getInfoFromApp'
+import { PlanningErrorsIndex } from '@/utils/baseboarditems'
 const userStore = useUsersData()
 const toolbarTitle = ref('')
 const bconfig: Ref<boardConfig> = ref(new boardConfig())
@@ -78,7 +79,8 @@ onMounted(async () => {
   const historyData = await getAppHistoryData()
   sprintDataStore.setHistory(historyData)
   const appContextInfo = await getAppContext()
-  usersList.value =  await getAppUserList()
+  usersList.value = await getAppUserList()
+  userStore.setUsers(usersList.value)
   const sprints = await getSprintConfiguration(appContextInfo)
   sprintDataStore.setsprintList(sprints)
   //console.log("Got sprints " + JSON.stringify(sprints))
@@ -106,8 +108,7 @@ onMounted(async () => {
 })
 
 
-async function getAllSprintItems(SprintInfo : Sprint )
-{
+async function getAllSprintItems(SprintInfo: Sprint) {
   itemsList.value = [...await getItemsFromApp(SprintInfo)]
   updateLevel('Story')
   updateLevel('Epic')
@@ -207,10 +208,9 @@ async function sprintChanged(item: Sprint) {
   toolbarTitle.value = sprintDataStore.getAppContext().boardDisplayName + ' ' + curSprint.name + ' progress status'
 }
 
-function updateCurrentUser(context : appContext )
-{
- // console.log('update current user context ' + JSON.stringify(context) )
- //console.log('update current user list ' + JSON.stringify(usersList.value) )
+function updateCurrentUser(context: appContext) {
+  // console.log('update current user context ' + JSON.stringify(context) )
+  //console.log('update current user list ' + JSON.stringify(usersList.value) )
   const index = usersList.value.findIndex(x => x.id == context.currentUser.id)
   if (index != -1) {
     currentUser.value = { ...usersList.value[index] }

@@ -69,10 +69,11 @@
 
 <script setup lang='ts'>
 
-import { boardItem, PlanningErrorsIndex } from '@/utils/boarditem';
+import { boardItem } from '@/utils/boarditem';
 import { onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { getRowTableColorClass } from '@/custom/states';
+import { PlanningErrorsIndex } from '@/utils/baseboarditems';
 
 const showEpicDetails = ref(false)
 const storyListTitle = ref("Sprint Stories")
