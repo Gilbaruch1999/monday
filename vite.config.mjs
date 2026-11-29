@@ -31,6 +31,7 @@ export default defineConfig({
             name: 'Roboto',
             weights: [100, 300, 400, 500, 700, 900],
             styles: ['normal', 'italic'],
+            subset: 'latin', // Prevents bundling cyrillic, greek, vietnamese, etc.
           },
         ],
       },
