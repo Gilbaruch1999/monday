@@ -1,5 +1,5 @@
 import { appContext } from "@/utils/boardCfg";
-import { boardItem } from "@/utils/boarditem";
+import { boardItem } from "@/custom/boarditem";
 import { sprintHistory } from "@/utils/historyData";
 import { Sprint } from "@/utils/sprintInfo";
 import { defineStore } from "pinia";

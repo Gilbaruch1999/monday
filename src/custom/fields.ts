@@ -14,4 +14,11 @@ export function initFieldsMap () {
   fieldsMap.set('color_mm5fnp1x', fieldsIDs.sizeEstimationID)
 }
 
+export enum issueTypes
+{
+  Level_1 = 'Feature',
+  Level_2 = 'Epic',
+  Level_3 = 'Story',
+  Level_4 = 'Task'
+}
 

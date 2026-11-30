@@ -15,7 +15,7 @@
 </template>
 
 <script setup lang='ts'>
-import type { boardItem } from '@/utils/boarditem';
+import type { boardItem } from '@/custom/boarditem';
 import { getCardColor } from '@/custom/states';
 
 

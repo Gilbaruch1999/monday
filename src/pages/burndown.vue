@@ -55,7 +55,7 @@ import { Chart, ChartData, ChartOptions, registerables } from "chart.js";
 
 
 import ChartDataLabels from 'chartjs-plugin-datalabels';
-import { boardItem } from "@/utils/boarditem";
+import { boardItem } from "@/custom/boarditem";
 import { addDays, getDaysdiff, isDateInList } from "@/utils/utils";
 import { retroData, useSprintData } from "../stores/sprintData";
 import { useUsersData } from "@/stores/usersData";

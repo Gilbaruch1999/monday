@@ -86,11 +86,18 @@ export function getDummyIdsList() {
 
             items: [
               {
-                id: "3323184903",
+                id: "3332405718",
               },
               {
-                id: "3339374630",
+                id: "3291809622",
               },
+              {
+                id: "3361670687",
+              },
+              {
+                id: "3291921464",
+              },
+
             ],
           },
         },
@@ -102,6 +109,7 @@ export function getDummyIdsList() {
 
 export function getMondayDummyBoardItems() {
   const res = {
+
   "data": {
     "items": [
       {
@@ -117,13 +125,13 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fb7mm",
-            "label": "Work In Progress",
-            "updated_at": "2026-11-17T10:36:21+00:00",
+            "label": "Done",
+            "updated_at": "2026-11-26T17:55:53+00:00",
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
             },
-            "text": "Work In Progress"
+            "text": "Done"
           },
           {
             "id": "color_mm5fx8bd",
@@ -796,13 +804,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Work In Progress",
-                "updated_at": "2026-11-24T09:02:18+00:00",
+                "label": "Done",
+                "updated_at": "2026-11-25T09:03:14+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Work In Progress"
+                "text": "Done"
               },
               {
                 "id": "color_mm5fx8bd",
@@ -881,13 +889,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
+                "label": "Done",
+                "updated_at": "2026-11-25T17:59:27+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Pending"
+                "text": "Done"
               },
               {
                 "id": "color_mm5fx8bd",
@@ -966,13 +974,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
+                "label": "Done",
+                "updated_at": "2026-11-26T10:39:27+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Pending"
+                "text": "Done"
               },
               {
                 "id": "color_mm5fx8bd",
@@ -1051,13 +1059,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
+                "label": "Done",
+                "updated_at": "2026-11-25T18:34:32+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Pending"
+                "text": "Done"
               },
               {
                 "id": "color_mm5fx8bd",
@@ -1136,13 +1144,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
+                "label": "Done",
+                "updated_at": "2026-11-25T18:34:36+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Pending"
+                "text": "Done"
               },
               {
                 "id": "color_mm5fx8bd",
@@ -1200,6 +1208,91 @@ export function getMondayDummyBoardItems() {
                   "title": "Assigned"
                 },
                 "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3387900915",
+            "name": "prepare in Figma",
+            "parent_item": {
+              "id": "3291809622",
+              "name": "🎨Weekly Goals - Design"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Done",
+                "updated_at": "2026-11-26T17:55:49+00:00",
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Done"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Story",
+                "updated_at": "2026-11-26T08:59:08+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Story"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "xS",
+                "updated_at": "2026-11-25T18:39:09+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "xS"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Where We At? 🕵️‍♂️",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Where We At? 🕵️‍♂️"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Why Though? 🤨",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Why Though? 🤨"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Not set",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Not set"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": ""
               }
             ],
             "subitems": []
@@ -1458,7 +1551,7 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "3293258640",
-            "name": "Lacky orders received popup",
+            "name": "Lucky orders received popup",
             "parent_item": {
               "id": "3291921464",
               "name": "🎨Lucky Orders Mechanic - Design"
@@ -1726,13 +1819,13 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fb7mm",
-            "label": "Pending",
-            "updated_at": null,
+            "label": "Stuck",
+            "updated_at": "2026-11-26T09:03:59+00:00",
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
             },
-            "text": "Pending"
+            "text": "Stuck"
           },
           {
             "id": "color_mm5fx8bd",
@@ -1807,13 +1900,13 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fb7mm",
-            "label": "Pending",
-            "updated_at": null,
+            "label": "Work In Progress",
+            "updated_at": "2026-11-26T17:56:07+00:00",
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
             },
-            "text": "Pending"
+            "text": "Work In Progress"
           },
           {
             "id": "color_mm5fx8bd",
@@ -1891,13 +1984,13 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
+                "label": "Work In Progress",
+                "updated_at": "2026-11-26T09:03:29+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Pending"
+                "text": "Work In Progress"
               },
               {
                 "id": "color_mm5fx8bd",

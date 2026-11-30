@@ -1,5 +1,5 @@
 /* cspell:disable */
-import { boardItem } from "@/utils/boarditem";
+import { boardItem } from "@/custom/boarditem";
 import { convertJSONtoSprint, Sprint } from "@/utils/sprintInfo";
 
 import { SeamlessApiClient } from "@mondaydotcomorg/api";
@@ -74,10 +74,11 @@ export async function getItemsFromApp(curSprint: Sprint): Promise<boardItem[]> {
     item.subitems.forEach((subItemElement: any) => {
       const subitem: boardItem = new boardItem(subItemElement);
       // console.log("Item type " + subitem.type)
-      if (subitem.type == "Task" || subitem.type == "Story") {
+       if (subitem.type == "Task" || subitem.type == "Story") {
         subitem.rootItemId = rootid;
         subitem.goalCategory = featureItem.goalCategory;
       }
+
       ret_val.push(subitem);
     }); // end 2Nd level loop
   }); // end item loop

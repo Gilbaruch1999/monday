@@ -48,7 +48,7 @@
 /* eslint-disable */
 
 const mondayapi = inject('monday') as MondayClientSdk
-import { boardItem } from '@/utils/boarditem';
+import { boardItem } from '@/custom/boarditem';
 import { computed, inject, onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { useUsersData } from '@/stores/usersData';

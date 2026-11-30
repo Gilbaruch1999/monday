@@ -69,7 +69,7 @@
 
 <script setup lang='ts'>
 
-import { boardItem } from '@/utils/boarditem';
+import { boardItem } from '@/custom/boarditem';
 import { onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { getRowTableColorClass } from '@/custom/states';

@@ -1,6 +1,6 @@
 import { fieldsMap } from "@/custom/fields";
 import { isDoneState } from "@/custom/states";
-import { baseBoardItem, fieldsIDs } from "./baseboarditems";
+import { baseBoardItem, fieldsIDs } from "../utils/baseboarditems";
 
 
 export class boardItem extends baseBoardItem {

@@ -1,5 +1,5 @@
 /* cspell:disable */
-import { boardItem } from "@/utils/boarditem";
+import { boardItem } from "@/custom/boarditem";
 import { convertJSONtoSprint, Sprint } from "@/utils/sprintInfo";
 
 import { SeamlessApiClient } from "@mondaydotcomorg/api";
