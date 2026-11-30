@@ -91,17 +91,6 @@ export class boardItem extends baseBoardItem {
     return ret_val;
   }
 
-  checkPlanningStatusTask() {
-    if (this.assignedTo.includes(",")) {
-      this.setErrorIndication(PlanningErrors.tooManyOwners);
-    }
-    if (this.storyPoints == 0 && this.sizeEstimation != "No Effort") {
-      this.setErrorIndication(PlanningErrors.noEstimationError);
-    }
-    if (this.storyPoints >= 4) {
-      this.setErrorIndication(PlanningErrors.itemNotBroken);
-    }
-  }
 
   checkPlanningStatusStory() {
     this.planningCheckErrors = "";
@@ -129,9 +118,6 @@ export class boardItem extends baseBoardItem {
   checkForPlanningIssues() {
     this.planningCheck = true;
     switch (this.type) {
-      case "Task":
-        this.checkPlanningStatusTask();
-        break;
       case "Story":
         this.checkPlanningStatusStory();
         this.checkSizeEstimation();

@@ -89,6 +89,7 @@ export abstract class baseBoardItem implements planningAppFields {
    // eslint-disable-next-line @typescript-eslint/no-explicit-any
    protected abstract updateFields(data: any) : void;
    protected abstract getPointsFromSize(): number;
+   protected abstract checkForPlanningIssues() :  void;
 
 }
 
