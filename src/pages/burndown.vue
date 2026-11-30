@@ -55,12 +55,13 @@ import { Chart, ChartData, ChartOptions, registerables } from "chart.js";
 
 
 import ChartDataLabels from 'chartjs-plugin-datalabels';
-import { boardItem } from "@/custom/boarditem";
+import { boardItem, CustomIssueTypes } from "@/custom/boarditem";
 import { addDays, getDaysdiff, isDateInList } from "@/utils/utils";
 import { retroData, useSprintData } from "../stores/sprintData";
 import { useUsersData } from "@/stores/usersData";
 import { Sprint } from "@/utils/sprintInfo";
 import { isDoneState } from "@/custom/states";
+
 
 
 
@@ -401,7 +402,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
   }
 
   if (detailedgrpah.value) {
-    arr = arr.filter(x => (x.type == "Story") || ((x.type == "Epic") && x.numOfSubitems == 0) || ((x.type == "Feature") && x.numOfSubitems == 0))
+    arr = arr.filter(x => (x.type == CustomIssueTypes.Level_3) || ((x.type ==  CustomIssueTypes.Level_2) && x.numOfSubitems == 0) || ((x.type == CustomIssueTypes.Level_1) && x.numOfSubitems == 0))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);

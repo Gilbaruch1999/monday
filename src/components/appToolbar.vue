@@ -62,7 +62,7 @@ import { userData } from '@/utils/users'
 import { getDaysdiff } from '@/utils/utils'
 import { useSprintData } from '../stores/sprintData'
 import { getAppContext, getAppHistoryData, getAppUserList, getBoardConfiguration, getItemsFromApp, getSprintConfiguration } from '@/custom/getInfoFromApp'
-import { PlanningErrorsIndex } from '@/utils/baseboarditems'
+
 const userStore = useUsersData()
 const toolbarTitle = ref('')
 const bconfig: Ref<boardConfig> = ref(new boardConfig())
@@ -182,7 +182,7 @@ function updateParents(index: number) {
     itemsList.value[pindex].doneStoryPoints += donePoints
 
     if (itemsList.value[index].planningCheck == false) {
-      itemsList.value[pindex].setErrorIndication(PlanningErrorsIndex.subItemError)
+      itemsList.value[pindex].setErrorIndication("Sub Item Error")
     }
   }
 

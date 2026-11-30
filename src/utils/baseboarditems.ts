@@ -1,4 +1,5 @@
 
+
 import { isDoneState } from "@/custom/states";
 
 export enum fieldsIDs {
@@ -27,15 +28,6 @@ interface planningAppFields {
   sizeEstimation: string;
 }
 
-export enum PlanningErrorsIndex {
-  noEstimationError = 0,
-  tooManyOwners = 1,
-  subItemError = 2,
-  itemNotBroken = 3,
-  parentSizeError = 4,
-  noCompletionDate = 5,
-  subitemNotDone = 6,
-}
 
 export abstract class baseBoardItem implements planningAppFields {
   id: string = "";
@@ -53,7 +45,7 @@ export abstract class baseBoardItem implements planningAppFields {
   numOfSubitems: number = 0;
   DoneDate: Date = new Date(0);
   planningCheck: boolean;
-  planningCheckErrors: boolean[] = [];
+  planningCheckErrors: string = "";
   parent: string = "";
   rootItemId: string = "";
   sortOrder: number = -1;
@@ -72,10 +64,10 @@ export abstract class baseBoardItem implements planningAppFields {
     this.doneStoryPoints = 0;
     this.planningCheck = false;
 
-    this.planningCheckErrors = new Array(
+   /* this.planningCheckErrors = new Array(
       Object.keys(PlanningErrorsIndex).filter((key) => isNaN(Number(key)))
         .length,
-    ).fill(false);
+    ).fill(false);*/
     this.updateFields(item.column_values);
   }
 
@@ -85,93 +77,19 @@ export abstract class baseBoardItem implements planningAppFields {
     else return Math.round((100 * this.doneStoryPoints) / this.storyPoints);
   }
 
-  getPointsFromSize(): number {
-    let ret_val: number;
-    switch (this.sizeEstimation) {
-      case "xS":
-        ret_val = 1;
-        break;
-      case "S":
-        ret_val = 2;
-        break;
-      case "M":
-        ret_val = 4;
-        break;
-      case "L":
-        ret_val = 8;
-        break;
-      case "xL":
-        ret_val = 16;
-        break;
-      default:
-        ret_val = 0;
-    }
 
-    return ret_val;
-  }
-
-  checkPlanningStatusTask() {
-    if (this.assignedTo.includes(",")) {
-      this.setErrorIndication(PlanningErrorsIndex.tooManyOwners);
-    }
-    if (this.storyPoints == 0 && this.sizeEstimation != "No Effort") {
-      this.setErrorIndication(PlanningErrorsIndex.noEstimationError);
-    }
-    if (this.storyPoints >= 4) {
-      this.setErrorIndication(PlanningErrorsIndex.itemNotBroken);
-    }
-  }
-
-  checkPlanningStatusStory() {
-    this.planningCheckErrors = [];
-    if (this.storyPoints == 0 && this.sizeEstimation != "No Effort") {
-      this.setErrorIndication(PlanningErrorsIndex.noEstimationError);
-    }
-
-    if (this.storyPoints >= 4 && this.numOfSubitems == 0) {
-      this.setErrorIndication(PlanningErrorsIndex.itemNotBroken);
-    }
-  }
-
-  checkSizeEstimation() {
-    // check that story size is correct compare to size estimation
-
-    const points = this.getPointsFromSize();
-    if (points > this.storyPoints * 1.75 || points < this.storyPoints * 0.75) {
-      this.setErrorIndication(PlanningErrorsIndex.parentSizeError);
-    }
-  }
-
-  setErrorIndication(index: PlanningErrorsIndex) {
+  setErrorIndication(errText : string) {
     this.planningCheck = false;
-    this.planningCheckErrors[index] = true;
+    this.planningCheckErrors =  this.planningCheckErrors + " , " + errText
+
   }
 
-  checkPlanningStatusEpic() {}
 
-  checkPlanningStatusFeature() {}
-
-  checkForPlanningIssues() {
-    this.planningCheck = true;
-    switch (this.type) {
-      case "Task":
-        this.checkPlanningStatusTask();
-        break;
-      case "Story":
-        this.checkPlanningStatusStory();
-        this.checkSizeEstimation();
-        break;
-      case "Epic":
-        this.checkPlanningStatusEpic();
-        break;
-      case "Feature":
-        this.checkPlanningStatusFeature();
-        break;
-    }
-  }
 
    // eslint-disable-next-line @typescript-eslint/no-explicit-any
    protected abstract updateFields(data: any) : void;
+   protected abstract getPointsFromSize(): number;
+
 }
 
 

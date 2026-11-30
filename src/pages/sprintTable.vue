@@ -17,7 +17,7 @@
         </template>
         <template #item.planningCheckErrors="item">
           <!-- @vue-ignore -->
-          <span> {{ getErrorString(item.item.planningCheckErrors) }}</span>
+          <span> {{ item.item.planningCheckErrors }}</span>
         </template>
       </v-data-table>
     </div>
@@ -37,7 +37,7 @@
         </template>
         <template #item.planningCheckErrors="item">
           <!-- @vue-ignore -->
-          <span> {{ getErrorString(item.item.planningCheckErrors) }}</span>
+          <span> {{ item.item.planningCheckErrors }}</span>
         </template>
       </v-data-table>
     </div>
@@ -57,7 +57,7 @@
         </template>
         <template #item.planningCheckErrors="item">
           <!-- @vue-ignore -->
-          <span> {{ getErrorString(item.item.planningCheckErrors) }}</span>
+          <span> {{ item.item.planningCheckErrors }}</span>
         </template>
       </v-data-table>
     </div>
@@ -73,7 +73,7 @@ import { boardItem } from '@/custom/boarditem';
 import { onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { getRowTableColorClass } from '@/custom/states';
-import { PlanningErrorsIndex } from '@/utils/baseboarditems';
+
 
 const showEpicDetails = ref(false)
 const storyListTitle = ref("Sprint Stories")
@@ -127,23 +127,7 @@ function getItems() {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function rowProps(data: any) {
   return getRowTableColorClass(data.item.status)
-  //return getCardColorClass(data.item.status)
 
- /* let ret_val = {}
-
-  switch (data.item.status) {
-    case 'Done':
-      //ret_val = { class: 'done_bg' }
-      ret_val = { class: 'bg-green-darken-1' }
-      break
-    case 'Next Sprint':
-      ret_val = { class: 'error_bg' }
-      break;
-    case 'Pushed Out':
-      ret_val = { class: 'pushedOut_bg' }
-      break;
-  }
-  return ret_val*/
 }
 
 
@@ -171,19 +155,6 @@ function epicRowClicked(event: any, row: any) {
   storyList.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
 }
 
-
-function getErrorString(erros: boolean[]): string {
-  let ret_val: string = "";
-  for (let index = 0; index < erros.length; index++) {
-
-    if (erros[index]) {
-      ret_val = ret_val + PlanningErrorsIndex[index].toString() + " "
-    }
-
-  }
-  return ret_val
-
-}
 
 watch(
   () => sprintDataStore.getsprintData(),
