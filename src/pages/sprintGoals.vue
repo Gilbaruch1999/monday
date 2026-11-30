@@ -9,9 +9,9 @@
     <div>
       <v-toolbar color="primary" :title="pagetitle">
         <v-radio-group v-model="itemType" inline @update:model-value="itemTypeChanged()">
-          <v-radio class="mt-6" label="Features" value="Feature"></v-radio>
-          <v-radio class="mt-6" label="Epics" value="Epic"></v-radio>
-          <v-radio class="mt-6" label="Stories" value="Story"></v-radio>
+          <v-radio class="mt-6" :label='CustomIssueTypes.Level_1' :value='CustomIssueTypes.Level_1'></v-radio>
+          <v-radio class="mt-6" :label='CustomIssueTypes.Level_2' :value='CustomIssueTypes.Level_2'></v-radio>
+          <v-radio class="mt-6" :label='CustomIssueTypes.Level_3' :value='CustomIssueTypes.Level_3'></v-radio>
         </v-radio-group>
       </v-toolbar>
       <v-card v-for="category in goalsCategory" :key="category.name" min-height="150" :color="category.color"
@@ -27,7 +27,7 @@
   </v-container>
 </template>
 <script setup lang='ts'>
-import { boardItem } from '@/custom/boarditem';
+import { boardItem, CustomIssueTypes } from '@/custom/boarditem';
 import { onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { isDoneState, isRemovedState } from '@/custom/states';
@@ -44,7 +44,7 @@ const poImage = [
   { src: "outstanding.jpeg", text: "Excited", color: "#F48FB1" },
 ]
 
-const itemType = ref("Feature")
+const itemType = ref(CustomIssueTypes.Level_3)
 
 const poImageSrc = ref("")
 const poImageColor = ref("")
@@ -79,7 +79,7 @@ function getGoals(category: string) {
 
 function updatePOStatus(items: boardItem[]) {
   let index = 0;
-  const arr = items.filter(X => isRemovedState(X.status) );
+  const arr = items.filter(X => isRemovedState(X.status));
   if (arr.filter(x => x.goalCategory == "Minimum" && !isDoneState(x.status)).length == 0) {
     index = 1;
     if (arr.filter(x => x.goalCategory == "Target" && !isDoneState(x.status)).length == 0)

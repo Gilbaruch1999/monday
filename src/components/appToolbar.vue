@@ -56,7 +56,7 @@ import { isDoneState } from '@/custom/states'
 import router from '@/router'
 import { useUsersData } from '@/stores/usersData'
 import { appContext, boardConfig } from '@/utils/boardCfg'
-import { boardItem } from '@/custom/boarditem'
+import { boardItem, CustomIssueTypes } from '@/custom/boarditem'
 import { Sprint } from '@/utils/sprintInfo'
 import { userData } from '@/utils/users'
 import { getDaysdiff } from '@/utils/utils'
@@ -110,9 +110,9 @@ onMounted(async () => {
 
 async function getAllSprintItems(SprintInfo: Sprint) {
   itemsList.value = [...await getItemsFromApp(SprintInfo)]
-  updateLevel('Story')
-  updateLevel('Epic')
-  updateLevel('Feature')
+  updateLevel(CustomIssueTypes.Level_3)
+  updateLevel(CustomIssueTypes.Level_2)
+  updateLevel(CustomIssueTypes.Level_1)
   sprintDataStore.setsprintData(itemsList.value)
 
 }
@@ -132,21 +132,11 @@ function findCurrentSprint(): Sprint {
 }
 
 // todo check and see if this still make sense
-function updateLevel(type: string) {
-  const arr = itemsList.value.filter(x => x.type == type)
+function updateLevel(issueType: CustomIssueTypes) {
+  const arr = itemsList.value.filter(x => x.type == issueType)
   for (const element of arr) {
-    switch (element.type) {
-      case 'Task': {
-        break
-      }
-      case 'Story':
-      case 'Epic':
-      case 'Feature': {
-        if (element.numOfSubitems == 0)
-          element.storyPoints = element.getPointsFromSize()
-        break
-      }
-    }
+    if (element.numOfSubitems == 0)
+      element.storyPoints = element.getPointsFromSize()
     element.checkForPlanningIssues()
     const index = itemsList.value.findIndex(x => x.id == element.id)
     if (index != -1)

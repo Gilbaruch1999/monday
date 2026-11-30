@@ -28,7 +28,7 @@
 
 <script setup lang='ts'>
 
-import type { boardItem } from "@/custom/boarditem";
+import { CustomIssueTypes, type boardItem } from "@/custom/boarditem";
 import type { ChartData} from "chart.js";
 import type { Ref} from "vue";
 import { Chart, registerables } from "chart.js";
@@ -250,7 +250,8 @@ onMounted(async () => {
 })
 
 function initData() {
-  itemsList.value = sprintDataStore.getsprintData().filter(x=> (x.type == "Feature") || ( (x.type == "Story")  && (x.numOfSubitems == 0) ))
+  // todo check this out seems like a problem
+  itemsList.value = sprintDataStore.getsprintData().filter(x=> (x.type == CustomIssueTypes.Level_1) || ( (x.type == CustomIssueTypes.Level_3)  && (x.numOfSubitems == 0) ))
   curSprint.value = sprintDataStore.getCursprintConfig()
   createBreakDownChart()
   statusHeader.value = sprintDataStore.getAppContext().boardDisplayName + " " + curSprint.value.name;

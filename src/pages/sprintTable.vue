@@ -69,7 +69,7 @@
 
 <script setup lang='ts'>
 
-import { boardItem } from '@/custom/boarditem';
+import { boardItem, CustomIssueTypes } from '@/custom/boarditem';
 import { onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { getRowTableColorClass } from '@/custom/states';
@@ -82,7 +82,6 @@ const featureList: Ref<boardItem[]> = ref([]);
 const epicList: Ref<boardItem[]> = ref([]);
 const lastEpicList: Ref<boardItem[]> = ref([]);
 const storyList: Ref<boardItem[]> = ref([]);
-const taskList: Ref<boardItem[]> = ref([]);
 const showEpics = ref(false)
 const showFeatures = ref(true)
 const sprintDataStore = useSprintData();
@@ -117,10 +116,9 @@ onMounted(async () => {
 function getItems() {
 
 
-  taskList.value = sprintDataStore.getsprintData().filter(x => x.type == "task")
-  storyList.value = sprintDataStore.getsprintData().filter(x => (x.type == "Story") || (x.type == "Bug"))
-  epicList.value = sprintDataStore.getsprintData().filter(x => (x.type == "Epic"))
-  featureList.value = sprintDataStore.getsprintData().filter(x => (x.type == "Feature")).sort((a, b) => a.sortOrder - b.sortOrder)
+  storyList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_3) || (x.type == "Bug"))
+  epicList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_2))
+  featureList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_1)).sort((a, b) => a.sortOrder - b.sortOrder)
   lastEpicList.value = epicList.value
 }
 

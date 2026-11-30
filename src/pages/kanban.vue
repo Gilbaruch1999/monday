@@ -48,7 +48,7 @@
 /* eslint-disable */
 
 const mondayapi = inject('monday') as MondayClientSdk
-import { boardItem } from '@/custom/boarditem';
+import { boardItem, CustomIssueTypes } from '@/custom/boarditem';
 import { computed, inject, onMounted, Ref, ref, watch } from 'vue';
 import { useSprintData } from "../stores/sprintData";
 import { useUsersData } from '@/stores/usersData';
@@ -149,7 +149,7 @@ function InitData() {
 
 function getItems(state: any): boardItem[] {
   let ret_val: boardItem[] = []
-  let list: boardItem[] = itemsList.value.filter(x => (x.type == "Story") || ((x.type == "Epic" && x.numOfSubitems == 0)))
+  let list: boardItem[] = itemsList.value.filter(x => (x.type == CustomIssueTypes.Level_3) || ((x.type == " CustomIssueTypes.Level_2" && x.numOfSubitems == 0)))
   var allowedStates: string[] = mapStates.get(state) ?? [];
   ret_val = list.filter(item => allowedStates.includes(item.status));
   //console.log("get items. status  " + state + " allowed state " + JSON.stringify(allowedStates))

@@ -63,7 +63,6 @@ export class boardItem extends baseBoardItem {
       }
     });
 
-    if (this.type == "Task") this.storyPoints = this.getPointsFromSize();
   }
 
   getPointsFromSize(): number {
@@ -98,7 +97,7 @@ export class boardItem extends baseBoardItem {
       this.setErrorIndication(PlanningErrors.noEstimationError);
     }
 
-    if (this.storyPoints >= 4 && this.numOfSubitems == 0) {
+    if (this.storyPoints >= 4) {
       this.setErrorIndication(PlanningErrors.itemNotBroken);
     }
   }
@@ -118,14 +117,14 @@ export class boardItem extends baseBoardItem {
   checkForPlanningIssues() {
     this.planningCheck = true;
     switch (this.type) {
-      case "Story":
+      case CustomIssueTypes.Level_3:
         this.checkPlanningStatusStory();
         this.checkSizeEstimation();
         break;
-      case "Epic":
+      case CustomIssueTypes.Level_2:
         this.checkPlanningStatusEpic();
         break;
-      case "Feature":
+      case CustomIssueTypes.Level_1:
         this.checkPlanningStatusFeature();
         break;
     }

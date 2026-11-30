@@ -412,7 +412,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
 
   }
   else {
-    arr = arr.filter(x => ((x.type == "Feature")))
+    arr = arr.filter(x => ((x.type == CustomIssueTypes.Level_3)))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);
@@ -468,7 +468,7 @@ function calcBurnUpDonw() {
     addBurnUpValues(items, currentIndex)
   }
   else {
-    const features = itemsList.value.filter(x => isDoneState(x.status) && x.type == "Feature")
+    const features = itemsList.value.filter(x => isDoneState(x.status) && x.type == CustomIssueTypes.Level_1)
     //console.log("Burn up not detailed " + JSON.stringify(features))
     addBurnUpValues(features, currentIndex)
   }
