@@ -18,6 +18,7 @@ export enum CustomIssueTypes
   Level_1 = 'Feature',
   Level_2 = 'Epic',
   Level_3 = 'Story',
+  Bug = 'Bug'
 }
 
 

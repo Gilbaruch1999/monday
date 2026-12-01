@@ -110,9 +110,11 @@ onMounted(async () => {
 
 async function getAllSprintItems(SprintInfo: Sprint) {
   itemsList.value = [...await getItemsFromApp(SprintInfo)]
+
   updateLevel(CustomIssueTypes.Level_3)
   updateLevel(CustomIssueTypes.Level_2)
   updateLevel(CustomIssueTypes.Level_1)
+  updateLevel(CustomIssueTypes.Bug)
   sprintDataStore.setsprintData(itemsList.value)
 
 }
@@ -152,6 +154,7 @@ function updateParents(index: number) {
     itemsList.value[index].domain = itemsList.value[rootIndex].domain
     itemsList.value[index].strategicCategory = itemsList.value[rootIndex].strategicCategory
   }
+
   itemsList.value[index].checkForPlanningIssues()
   if (pindex != -1) {
     itemsList.value[pindex].numOfSubitems++

@@ -20,6 +20,7 @@ import AppToolbar from './components/appToolbar.vue';
   font-weight: bolder;
   font-style: italic;
   color: white;
+  margin-bottom: 10px;
 
 }
 

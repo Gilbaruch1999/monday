@@ -402,7 +402,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
   }
 
   if (detailedgrpah.value) {
-    arr = arr.filter(x => (x.type == CustomIssueTypes.Level_3) || ((x.type ==  CustomIssueTypes.Level_2) && x.numOfSubitems == 0) || ((x.type == CustomIssueTypes.Level_1) && x.numOfSubitems == 0))
+    arr = arr.filter(x => (x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug) || ((x.type ==  CustomIssueTypes.Level_2) && x.numOfSubitems == 0) || ((x.type == CustomIssueTypes.Level_1) && x.numOfSubitems == 0))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);
@@ -412,7 +412,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
 
   }
   else {
-    arr = arr.filter(x => ((x.type == CustomIssueTypes.Level_3)))
+    arr = arr.filter(x => ((x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug) ))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);

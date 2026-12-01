@@ -4,7 +4,7 @@
 
     <div v-if="showFeatures">
       <v-toolbar color="primary">
-        <v-toolbar-title>Sprint Features</v-toolbar-title>
+        <v-toolbar-title>{{ level1Title }}</v-toolbar-title>
       </v-toolbar>
       <v-data-table :items="featureList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="featureRowClicked">
@@ -23,8 +23,8 @@
     </div>
 
     <div v-if="showEpics">
-      <v-toolbar color="primary">
-        <v-toolbar-title>{{ epicListTitle }}</v-toolbar-title>
+      <v-toolbar  class="mt-10" color="primary">
+        <v-toolbar-title>{{ level2Title }}</v-toolbar-title>
       </v-toolbar>
       <v-data-table :items="epicList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="epicRowClicked">
@@ -43,8 +43,8 @@
     </div>
 
     <div v-if="showEpicDetails">
-      <v-toolbar color="primary">
-        <v-toolbar-title>{{ storyListTitle }}</v-toolbar-title>
+      <v-toolbar  class="mt-10" color="primary">
+        <v-toolbar-title>{{ level3Title }}</v-toolbar-title>
       </v-toolbar>
       <v-data-table :items="storyList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps">
@@ -76,8 +76,9 @@ import { getRowTableColorClass } from '@/custom/states';
 
 
 const showEpicDetails = ref(false)
-const storyListTitle = ref("Sprint Stories")
-const epicListTitle = ref("Sprint Epics")
+const level1Title = ref("Sprint " + CustomIssueTypes.Level_1 + 's')
+const level2Title = ref("Sprint " + CustomIssueTypes.Level_2 + 's')
+const level3Title = ref("Sprint " + CustomIssueTypes.Level_3 + 's')
 const featureList: Ref<boardItem[]> = ref([]);
 const epicList: Ref<boardItem[]> = ref([]);
 const lastEpicList: Ref<boardItem[]> = ref([]);
@@ -116,9 +117,9 @@ onMounted(async () => {
 function getItems() {
 
 
-  storyList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_3) || (x.type == "Bug"))
+  storyList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_3))
   epicList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_2))
-  featureList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_1)).sort((a, b) => a.sortOrder - b.sortOrder)
+  featureList.value = sprintDataStore.getsprintData().filter(x => ((x.type == CustomIssueTypes.Level_1) || (x.type == CustomIssueTypes.Bug))).sort((a, b) => a.sortOrder - b.sortOrder)
   lastEpicList.value = epicList.value
 }
 
@@ -134,12 +135,12 @@ function featureRowClicked(event: any, row: any) {
   if (showEpics.value == true) {
     showEpics.value = false;
     showEpicDetails.value = false;
-    epicListTitle.value = "Sprint Epics"
+    level2Title.value = "Sprint " + CustomIssueTypes.Level_2 + 's'
     getItems()
   }
   else {
     showEpics.value = true;
-    epicListTitle.value = "Children of feature " + row.item.title
+    level2Title.value = "Children of " + CustomIssueTypes.Level_1 + " " + row.item.title
     featureList.value = sprintDataStore.getsprintData().filter(x => x.id == row.item.id)
     epicList.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
 
@@ -149,7 +150,7 @@ function featureRowClicked(event: any, row: any) {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function epicRowClicked(event: any, row: any) {
   showEpicDetails.value = true;
-  storyListTitle.value = "childrent of Epic " + row.item.title
+  level3Title.value = "childrent of " + CustomIssueTypes.Level_2 + " " + row.item.title
   storyList.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
 }
 

@@ -1,20 +1,15 @@
-
-
 import { isDoneState } from "@/custom/states";
 
 export enum fieldsIDs {
-assignedToID = 1,
-statusID = 2,
-domainID = 3,
-strategicCategoryID = 4,
-goalCategoryID = 5,
-sizeEstimationID = 6,
-issueTypeID = 7,
-planningStatusID = 8,
-
+  assignedToID = 1,
+  statusID = 2,
+  domainID = 3,
+  strategicCategoryID = 4,
+  goalCategoryID = 5,
+  sizeEstimationID = 6,
+  issueTypeID = 7,
+  planningStatusID = 8,
 }
-
-
 
 interface planningAppFields {
   id: string;
@@ -27,7 +22,6 @@ interface planningAppFields {
   goalCategory: string;
   sizeEstimation: string;
 }
-
 
 export abstract class baseBoardItem implements planningAppFields {
   id: string = "";
@@ -64,7 +58,7 @@ export abstract class baseBoardItem implements planningAppFields {
     this.doneStoryPoints = 0;
     this.planningCheck = false;
 
-   /* this.planningCheckErrors = new Array(
+    /* this.planningCheckErrors = new Array(
       Object.keys(PlanningErrorsIndex).filter((key) => isNaN(Number(key)))
         .length,
     ).fill(false);*/
@@ -77,20 +71,15 @@ export abstract class baseBoardItem implements planningAppFields {
     else return Math.round((100 * this.doneStoryPoints) / this.storyPoints);
   }
 
-
-  setErrorIndication(errText : string) {
+  setErrorIndication(errText: string) {
     this.planningCheck = false;
-    this.planningCheckErrors =  this.planningCheckErrors + " , " + errText
-
+    if (this.planningCheckErrors.length > 2)
+      this.planningCheckErrors = this.planningCheckErrors + " , " + errText;
+    else this.planningCheckErrors = errText;
   }
 
-
-
-   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-   protected abstract updateFields(data: any) : void;
-   protected abstract getPointsFromSize(): number;
-   protected abstract checkForPlanningIssues() :  void;
-
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  protected abstract updateFields(data: any): void;
+  protected abstract getPointsFromSize(): number;
+  protected abstract checkForPlanningIssues(): void;
 }
-
-

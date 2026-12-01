@@ -109,12 +109,11 @@ export function getDummyIdsList() {
 
 export function getMondayDummyBoardItems() {
   const res = {
-
   "data": {
     "items": [
       {
-        "id": "3291809622",
-        "name": "🎨Weekly Goals - Design",
+        "id": "3208302220",
+        "name": "🎨 Tournaments - Only UI",
         "column_values": [
           {
             "column": {
@@ -125,18 +124,18 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fb7mm",
-            "label": "Done",
-            "updated_at": "2026-11-26T17:55:53+00:00",
+            "label": "Pending",
+            "updated_at": "2026-09-13T11:10:02+00:00",
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
             },
-            "text": "Done"
+            "text": "Pending"
           },
           {
             "id": "color_mm5fx8bd",
             "label": "Feature",
-            "updated_at": "2026-10-18T17:37:52+00:00",
+            "updated_at": "2026-09-06T14:09:14+00:00",
             "column": {
               "id": "color_mm5fx8bd",
               "title": "Issue Type"
@@ -146,7 +145,7 @@ export function getMondayDummyBoardItems() {
           {
             "id": "color_mm5fnp1x",
             "label": "L",
-            "updated_at": "2026-11-04T14:49:21+00:00",
+            "updated_at": "2026-09-08T10:16:30+00:00",
             "column": {
               "id": "color_mm5fnp1x",
               "title": "Size Estimation"
@@ -156,7 +155,7 @@ export function getMondayDummyBoardItems() {
           {
             "id": "color_mm5fj7av",
             "label": "Lobby",
-            "updated_at": "2026-10-18T17:37:56+00:00",
+            "updated_at": "2026-09-06T14:22:51+00:00",
             "column": {
               "id": "color_mm5fj7av",
               "title": "Domain"
@@ -165,18 +164,18 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fqavz",
-            "label": "Vision",
-            "updated_at": "2026-10-18T17:38:02+00:00",
+            "label": "Game Content",
+            "updated_at": "2026-09-06T14:23:17+00:00",
             "column": {
               "id": "color_mm5fqavz",
               "title": "Strategic Category"
             },
-            "text": "Vision"
+            "text": "Game Content"
           },
           {
             "id": "color_mm5k7m7a",
             "label": "Target",
-            "updated_at": "2026-11-02T09:22:43+00:00",
+            "updated_at": "2026-09-07T13:07:01+00:00",
             "column": {
               "id": "color_mm5k7m7a",
               "title": "Sprint Goal"
@@ -193,11 +192,11 @@ export function getMondayDummyBoardItems() {
         ],
         "subitems": [
           {
-            "id": "3330600140",
-            "name": "Weekly Goals icon for lobby",
+            "id": "3208394085",
+            "name": "🎨Tournament Lobby Entry icon",
             "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
+              "id": "3208302220",
+              "name": "🎨 Tournaments - Only UI"
             },
             "column_values": [
               {
@@ -209,18 +208,695 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-23T09:02:23+00:00",
+                "label": "Pending",
+                "updated_at": "2026-09-14T08:31:16+00:00",
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Done"
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-09-06T14:22:45+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-09-08T10:14:32+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Lobby",
+                "updated_at": "2026-09-06T14:22:51+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Lobby"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Game Content",
+                "updated_at": "2026-11-17T09:21:02+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Game Content"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Target",
+                "updated_at": "2026-11-17T09:21:03+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Target"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3208397846",
+            "name": "🎨 Tournament Bracket & Progress",
+            "parent_item": {
+              "id": "3208302220",
+              "name": "🎨 Tournaments - Only UI"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": "2026-09-14T08:31:16+00:00",
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-09-06T14:22:45+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "M",
+                "updated_at": "2026-09-08T10:16:25+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "M"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Lobby",
+                "updated_at": "2026-09-06T14:22:51+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Lobby"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Game Content",
+                "updated_at": "2026-11-17T09:21:02+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Game Content"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Target",
+                "updated_at": "2026-11-17T09:21:03+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Target"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3208403299",
+            "name": "🎨 Tournament Entry Popup",
+            "parent_item": {
+              "id": "3208302220",
+              "name": "🎨 Tournaments - Only UI"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": "2026-09-14T08:31:16+00:00",
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-09-06T14:22:45+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-09-08T10:14:39+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Lobby",
+                "updated_at": "2026-09-06T14:22:51+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Lobby"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Game Content",
+                "updated_at": "2026-11-17T09:21:02+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Game Content"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Target",
+                "updated_at": "2026-11-17T09:21:03+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Target"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3208409326",
+            "name": "🎨Tournament Winner & Reward Opening",
+            "parent_item": {
+              "id": "3208302220",
+              "name": "🎨 Tournaments - Only UI"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": "2026-09-14T08:31:16+00:00",
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-09-06T14:22:45+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-09-08T10:16:03+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Lobby",
+                "updated_at": "2026-09-06T14:22:51+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Lobby"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Game Content",
+                "updated_at": "2026-11-17T09:21:02+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Game Content"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Target",
+                "updated_at": "2026-11-17T09:21:03+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Target"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          }
+        ]
+      },
+      {
+        "id": "3260328957",
+        "name": "FTUE Stage 2–3 Learning Split - dev",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Feature",
+            "updated_at": "2026-10-05T08:42:20+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Feature"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "xL",
+            "updated_at": "2026-10-07T21:00:24+00:00",
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "xL"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "Onboarding",
+            "updated_at": "2026-10-04T22:14:30+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "Onboarding"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "User Needs",
+            "updated_at": "2026-10-04T22:14:37+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "User Needs"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Minimum",
+            "updated_at": "2026-10-04T22:14:40+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Minimum"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": "Asaf Bashari"
+          }
+        ],
+        "subitems": [
+          {
+            "id": "3260317509",
+            "name": "Move Booster Unlock to Stage 3",
+            "parent_item": {
+              "id": "3260328957",
+              "name": "FTUE Stage 2–3 Learning Split - dev"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-10-05T08:42:21+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "L",
+                "updated_at": "2026-10-07T20:58:38+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "L"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-04T22:29:29+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-04T22:29:27+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-04T22:29:30+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Asaf Bashari"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3260329051",
+            "name": "PvP Learning Only",
+            "parent_item": {
+              "id": "3260328957",
+              "name": "FTUE Stage 2–3 Learning Split - dev"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-10-05T08:42:21+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-10-07T20:59:27+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-04T22:29:29+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-04T22:29:27+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "User Needs"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-04T22:29:30+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Asaf Bashari"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3260329060",
+            "name": "Booster Learning",
+            "parent_item": {
+              "id": "3260328957",
+              "name": "FTUE Stage 2–3 Learning Split - dev"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Epic",
+                "updated_at": "2026-10-05T08:42:21+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Epic"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-10-07T21:00:19+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-04T22:29:29+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-04T22:29:27+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "User Needs"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-04T22:29:30+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Asaf Bashari"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3268667728",
+            "name": "Rebuild Sequence 3",
+            "parent_item": {
+              "id": "3260317509",
+              "name": "Move Booster Unlock to Stage 3"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
               },
               {
                 "id": "color_mm5fx8bd",
                 "label": "Story",
-                "updated_at": "2026-11-05T08:58:16+00:00",
+                "updated_at": "2026-10-08T08:13:44+00:00",
                 "column": {
                   "id": "color_mm5fx8bd",
                   "title": "Issue Type"
@@ -230,7 +906,7 @@ export function getMondayDummyBoardItems() {
               {
                 "id": "color_mm5fnp1x",
                 "label": "S",
-                "updated_at": "2026-11-04T13:42:36+00:00",
+                "updated_at": "2026-10-07T20:58:32+00:00",
                 "column": {
                   "id": "color_mm5fnp1x",
                   "title": "Size Estimation"
@@ -239,50 +915,50 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
+                "label": "Onboarding",
+                "updated_at": "2026-10-08T08:13:50+00:00",
                 "column": {
                   "id": "color_mm5fj7av",
                   "title": "Domain"
                 },
-                "text": "Where We At? 🕵️‍♂️"
+                "text": "Onboarding"
               },
               {
                 "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
+                "label": "User Needs",
+                "updated_at": "2026-10-08T08:13:52+00:00",
                 "column": {
                   "id": "color_mm5fqavz",
                   "title": "Strategic Category"
                 },
-                "text": "Why Though? 🤨"
+                "text": "User Needs"
               },
               {
                 "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
+                "label": "Minimum",
+                "updated_at": "2026-10-08T08:13:53+00:00",
                 "column": {
                   "id": "color_mm5k7m7a",
                   "title": "Sprint Goal"
                 },
-                "text": "Not set"
+                "text": "Minimum"
               },
               {
                 "column": {
                   "id": "person",
                   "title": "Assigned"
                 },
-                "text": "Katerina sayko"
+                "text": ""
               }
             ],
             "subitems": []
           },
           {
-            "id": "3330605399",
-            "name": "Popup weekly goals",
+            "id": "3268670895",
+            "name": "Change lobby sequence between stages",
             "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
+              "id": "3260317509",
+              "name": "Move Booster Unlock to Stage 3"
             },
             "column_values": [
               {
@@ -294,18 +970,103 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-19T14:01:33+00:00",
+                "label": "Pending",
+                "updated_at": null,
                 "column": {
                   "id": "color_mm5fb7mm",
                   "title": "Planning Status"
                 },
-                "text": "Done"
+                "text": "Pending"
               },
               {
                 "id": "color_mm5fx8bd",
                 "label": "Story",
-                "updated_at": "2026-11-05T08:58:18+00:00",
+                "updated_at": "2026-10-08T08:13:44+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Story"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "xS",
+                "updated_at": "2026-10-07T20:58:28+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "xS"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-08T08:13:50+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-08T08:13:52+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "User Needs"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-08T08:13:53+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": ""
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3268674515",
+            "name": "Rebuild Sequence 2",
+            "parent_item": {
+              "id": "3260317509",
+              "name": "Move Booster Unlock to Stage 3"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Story",
+                "updated_at": "2026-10-08T08:13:44+00:00",
                 "column": {
                   "id": "color_mm5fx8bd",
                   "title": "Issue Type"
@@ -315,7 +1076,7 @@ export function getMondayDummyBoardItems() {
               {
                 "id": "color_mm5fnp1x",
                 "label": "S",
-                "updated_at": "2026-11-04T13:42:49+00:00",
+                "updated_at": "2026-10-07T20:58:34+00:00",
                 "column": {
                   "id": "color_mm5fnp1x",
                   "title": "Size Estimation"
@@ -324,968 +1085,33 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
+                "label": "Onboarding",
+                "updated_at": "2026-10-08T08:13:50+00:00",
                 "column": {
                   "id": "color_mm5fj7av",
                   "title": "Domain"
                 },
-                "text": "Where We At? 🕵️‍♂️"
+                "text": "Onboarding"
               },
               {
                 "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
+                "label": "User Needs",
+                "updated_at": "2026-10-08T08:13:52+00:00",
                 "column": {
                   "id": "color_mm5fqavz",
                   "title": "Strategic Category"
                 },
-                "text": "Why Though? 🤨"
+                "text": "User Needs"
               },
               {
                 "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
+                "label": "Minimum",
+                "updated_at": "2026-10-08T08:13:53+00:00",
                 "column": {
                   "id": "color_mm5k7m7a",
                   "title": "Sprint Goal"
                 },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330797449",
-            "name": "Spend 30 Minutes in Matches - time icon",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-24T09:02:14+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:23+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-11-04T14:43:36+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330809226",
-            "name": "trophy icon for Earn 120 Trophies",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-24T09:02:16+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:45:54+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330811470",
-            "name": "flower icon - Create 250 Flowers",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-24T09:02:16+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:45:22+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330813668",
-            "name": "Complete 125 Orders",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-24T15:20:59+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-11-04T14:45:28+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330813781",
-            "name": "booster icon - Use Booster 25 Times",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-24T15:30:55+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:46:16+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330814084",
-            "name": "Match icon for: Play 25 Matches, Win 15 Matches Win 5 Matches in a Row, Win 5 Matches Using the Freeze Card Win a Match by at Least 30 Points",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-25T09:03:14+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:20+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-11-04T14:41:46+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330817027",
-            "name": "icon for: Merge 500 Items, Pull 2,000 Items",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-25T17:59:27+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-11-04T14:44:55+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330824664",
-            "name": "Energy icon for Earn 2,000 Energy Points, Earn 100 Energy Points in a Single Match",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-26T10:39:27+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:47:07+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330825837",
-            "name": "coin icon for Spend 500 Coins",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-25T18:34:32+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:48:30+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3330829302",
-            "name": "zz icon for Upgrade Something in the Zen Zone Twice",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-25T18:34:36+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-05T08:58:37+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-11-04T14:48:49+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3387900915",
-            "name": "prepare in Figma",
-            "parent_item": {
-              "id": "3291809622",
-              "name": "🎨Weekly Goals - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Done",
-                "updated_at": "2026-11-26T17:55:49+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Done"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-26T08:59:08+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-11-25T18:39:09+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Where We At? 🕵️‍♂️",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Where We At? 🕵️‍♂️"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Why Though? 🤨",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Why Though? 🤨"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Not set",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Not set"
+                "text": "Minimum"
               },
               {
                 "column": {
@@ -1300,8 +1126,8 @@ export function getMondayDummyBoardItems() {
         ]
       },
       {
-        "id": "3291921464",
-        "name": "🎨Lucky Orders Mechanic - Design",
+        "id": "3260332011",
+        "name": "Daily Rewards - Dev",
         "column_values": [
           {
             "column": {
@@ -1313,7 +1139,7 @@ export function getMondayDummyBoardItems() {
           {
             "id": "color_mm5fb7mm",
             "label": "Pending",
-            "updated_at": "2026-11-08T15:00:37+00:00",
+            "updated_at": null,
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
@@ -1323,7 +1149,169 @@ export function getMondayDummyBoardItems() {
           {
             "id": "color_mm5fx8bd",
             "label": "Feature",
-            "updated_at": "2026-10-18T20:53:36+00:00",
+            "updated_at": "2026-10-04T21:44:41+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Feature"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "How Many Coffees Do I need? ☕",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "How Many Coffees Do I need? ☕"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "Lobby",
+            "updated_at": "2026-10-04T21:44:15+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "Lobby"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "Monetization\\Data",
+            "updated_at": "2026-10-04T21:44:17+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "Monetization\\Data"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Target",
+            "updated_at": "2026-10-04T21:44:36+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Target"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": ""
+          }
+        ],
+        "subitems": []
+      },
+      {
+        "id": "3260336648",
+        "name": "Track Merges & Sales in FTUE Stages 2–3",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Feature",
+            "updated_at": "2026-10-05T08:41:54+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Feature"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "xS",
+            "updated_at": "2026-10-07T20:54:32+00:00",
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "xS"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "Onboarding",
+            "updated_at": "2026-10-04T22:36:03+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "Onboarding"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "Monetization\\Data",
+            "updated_at": "2026-10-04T22:36:09+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "Monetization\\Data"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Minimum",
+            "updated_at": "2026-10-04T22:36:11+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Minimum"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": "Asaf Bashari"
+          }
+        ],
+        "subitems": []
+      },
+      {
+        "id": "3260342113",
+        "name": "Add Recovery Guidance to FTUE Stage 2",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Feature",
+            "updated_at": "2026-10-04T22:41:08+00:00",
             "column": {
               "id": "color_mm5fx8bd",
               "title": "Issue Type"
@@ -1333,7 +1321,7 @@ export function getMondayDummyBoardItems() {
           {
             "id": "color_mm5fnp1x",
             "label": "M",
-            "updated_at": "2026-10-19T10:36:01+00:00",
+            "updated_at": "2026-10-07T21:04:57+00:00",
             "column": {
               "id": "color_mm5fnp1x",
               "title": "Size Estimation"
@@ -1342,28 +1330,442 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fj7av",
-            "label": "Brainstorm Match",
-            "updated_at": "2026-10-18T20:53:28+00:00",
+            "label": "Onboarding",
+            "updated_at": "2026-10-04T22:41:10+00:00",
             "column": {
               "id": "color_mm5fj7av",
               "title": "Domain"
             },
-            "text": "Brainstorm Match"
+            "text": "Onboarding"
           },
           {
             "id": "color_mm5fqavz",
-            "label": "Game Content",
-            "updated_at": "2026-10-18T20:53:31+00:00",
+            "label": "User Needs",
+            "updated_at": "2026-10-04T22:41:12+00:00",
             "column": {
               "id": "color_mm5fqavz",
               "title": "Strategic Category"
             },
-            "text": "Game Content"
+            "text": "User Needs"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Minimum",
+            "updated_at": "2026-10-04T22:41:14+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Minimum"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": "Asaf Bashari"
+          }
+        ],
+        "subitems": [
+          {
+            "id": "3268675474",
+            "name": "Add timer watchdog for player actions",
+            "parent_item": {
+              "id": "3260342113",
+              "name": "Add Recovery Guidance to FTUE Stage 2"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Story",
+                "updated_at": "2026-10-08T08:10:57+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Story"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-10-07T21:04:54+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "S"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-08T08:10:58+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-08T08:11:00+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "User Needs"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-08T08:11:02+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Asaf Bashari"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3268683214",
+            "name": "Force specific hint actions",
+            "parent_item": {
+              "id": "3260342113",
+              "name": "Add Recovery Guidance to FTUE Stage 2"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Story",
+                "updated_at": "2026-10-08T08:10:57+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Story"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "xS",
+                "updated_at": "2026-10-07T21:04:56+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": "xS"
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "Onboarding",
+                "updated_at": "2026-10-08T08:10:58+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "Onboarding"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "User Needs",
+                "updated_at": "2026-10-08T08:11:00+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "User Needs"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Minimum",
+                "updated_at": "2026-10-08T08:11:02+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Minimum"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Asaf Bashari"
+              }
+            ],
+            "subitems": []
+          }
+        ]
+      },
+      {
+        "id": "3260342672",
+        "name": "Fix Mio Lobby Idle Animation - Dev",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Bug",
+            "updated_at": "2026-10-04T22:52:50+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Bug"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "No Effort",
+            "updated_at": "2026-10-08T08:12:20+00:00",
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "S"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "Lobby",
+            "updated_at": "2026-10-04T22:52:53+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "Lobby"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "Disruption",
+            "updated_at": "2026-10-04T22:52:57+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "Disruption"
           },
           {
             "id": "color_mm5k7m7a",
             "label": "Outstanding",
-            "updated_at": "2026-10-18T20:53:07+00:00",
+            "updated_at": "2026-10-04T22:52:59+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Outstanding"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": "Asaf Bashari"
+          }
+        ],
+        "subitems": []
+      },
+      {
+        "id": "3323162107",
+        "name": "🎨Enso Community World (בבנייה - לפשט mvp)",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Feature",
+            "updated_at": "2026-11-01T21:10:57+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Feature"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "How Many Coffees Do I need? ☕",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "How Many Coffees Do I need? ☕"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "Enso Community",
+            "updated_at": "2026-11-01T21:11:39+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "Enso Community"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "Vision",
+            "updated_at": "2026-11-01T21:11:08+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "Vision"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Minimum",
+            "updated_at": "2026-11-01T21:11:00+00:00",
+            "column": {
+              "id": "color_mm5k7m7a",
+              "title": "Sprint Goal"
+            },
+            "text": "Minimum"
+          },
+          {
+            "column": {
+              "id": "person",
+              "title": "Assigned"
+            },
+            "text": ""
+          }
+        ],
+        "subitems": []
+      },
+      {
+        "id": "3328055940",
+        "name": "🎨iOS App Store: Search Results & Header Assets",
+        "column_values": [
+          {
+            "column": {
+              "id": "subtasks_mkrmtgvm",
+              "title": "Subitems"
+            },
+            "text": null
+          },
+          {
+            "id": "color_mm5fb7mm",
+            "label": "Pending",
+            "updated_at": null,
+            "column": {
+              "id": "color_mm5fb7mm",
+              "title": "Planning Status"
+            },
+            "text": "Pending"
+          },
+          {
+            "id": "color_mm5fx8bd",
+            "label": "Feature",
+            "updated_at": "2026-11-03T13:58:34+00:00",
+            "column": {
+              "id": "color_mm5fx8bd",
+              "title": "Issue Type"
+            },
+            "text": "Feature"
+          },
+          {
+            "id": "color_mm5fnp1x",
+            "label": "M",
+            "updated_at": "2026-11-04T13:45:24+00:00",
+            "column": {
+              "id": "color_mm5fnp1x",
+              "title": "Size Estimation"
+            },
+            "text": "M"
+          },
+          {
+            "id": "color_mm5fj7av",
+            "label": "General",
+            "updated_at": "2026-11-03T13:58:39+00:00",
+            "column": {
+              "id": "color_mm5fj7av",
+              "title": "Domain"
+            },
+            "text": "General"
+          },
+          {
+            "id": "color_mm5fqavz",
+            "label": "Monetization\\Data",
+            "updated_at": "2026-11-03T13:58:41+00:00",
+            "column": {
+              "id": "color_mm5fqavz",
+              "title": "Strategic Category"
+            },
+            "text": "Monetization\\Data"
+          },
+          {
+            "id": "color_mm5k7m7a",
+            "label": "Outstanding",
+            "updated_at": "2026-11-03T13:58:43+00:00",
             "column": {
               "id": "color_mm5k7m7a",
               "title": "Sprint Goal"
@@ -1380,11 +1782,11 @@ export function getMondayDummyBoardItems() {
         ],
         "subitems": [
           {
-            "id": "3293248597",
-            "name": "icon for Trophy progression",
+            "id": "3330600831",
+            "name": "header 1",
             "parent_item": {
-              "id": "3291921464",
-              "name": "🎨Lucky Orders Mechanic - Design"
+              "id": "3328055940",
+              "name": "🎨iOS App Store: Search Results & Header Assets"
             },
             "column_values": [
               {
@@ -1407,7 +1809,7 @@ export function getMondayDummyBoardItems() {
               {
                 "id": "color_mm5fx8bd",
                 "label": "Story",
-                "updated_at": "2026-10-28T09:05:17+00:00",
+                "updated_at": "2026-11-05T08:59:04+00:00",
                 "column": {
                   "id": "color_mm5fx8bd",
                   "title": "Issue Type"
@@ -1417,7 +1819,92 @@ export function getMondayDummyBoardItems() {
               {
                 "id": "color_mm5fnp1x",
                 "label": "S",
-                "updated_at": "2026-10-19T10:29:06+00:00",
+                "updated_at": "2026-11-04T13:45:38+00:00",
+                "column": {
+                  "id": "color_mm5fnp1x",
+                  "title": "Size Estimation"
+                },
+                "text": ""
+              },
+              {
+                "id": "color_mm5fj7av",
+                "label": "General",
+                "updated_at": "2026-11-16T13:58:22+00:00",
+                "column": {
+                  "id": "color_mm5fj7av",
+                  "title": "Domain"
+                },
+                "text": "General"
+              },
+              {
+                "id": "color_mm5fqavz",
+                "label": "Monetization\\Data",
+                "updated_at": "2026-11-16T13:58:23+00:00",
+                "column": {
+                  "id": "color_mm5fqavz",
+                  "title": "Strategic Category"
+                },
+                "text": "Monetization\\Data"
+              },
+              {
+                "id": "color_mm5k7m7a",
+                "label": "Outstanding",
+                "updated_at": "2026-11-16T13:58:27+00:00",
+                "column": {
+                  "id": "color_mm5k7m7a",
+                  "title": "Sprint Goal"
+                },
+                "text": "Outstanding"
+              },
+              {
+                "column": {
+                  "id": "person",
+                  "title": "Assigned"
+                },
+                "text": "Katerina sayko"
+              }
+            ],
+            "subitems": []
+          },
+          {
+            "id": "3330618023",
+            "name": "header 2",
+            "parent_item": {
+              "id": "3328055940",
+              "name": "🎨iOS App Store: Search Results & Header Assets"
+            },
+            "column_values": [
+              {
+                "column": {
+                  "id": "subtasks_mkrmtgvm",
+                  "title": "Subitems"
+                },
+                "text": null
+              },
+              {
+                "id": "color_mm5fb7mm",
+                "label": "Pending",
+                "updated_at": null,
+                "column": {
+                  "id": "color_mm5fb7mm",
+                  "title": "Planning Status"
+                },
+                "text": "Pending"
+              },
+              {
+                "id": "color_mm5fx8bd",
+                "label": "Story",
+                "updated_at": "2026-11-05T08:59:09+00:00",
+                "column": {
+                  "id": "color_mm5fx8bd",
+                  "title": "Issue Type"
+                },
+                "text": "Story"
+              },
+              {
+                "id": "color_mm5fnp1x",
+                "label": "S",
+                "updated_at": "2026-11-04T13:45:41+00:00",
                 "column": {
                   "id": "color_mm5fnp1x",
                   "title": "Size Estimation"
@@ -1426,368 +1913,28 @@ export function getMondayDummyBoardItems() {
               },
               {
                 "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-10-28T09:05:19+00:00",
+                "label": "General",
+                "updated_at": "2026-11-16T13:58:22+00:00",
                 "column": {
                   "id": "color_mm5fj7av",
                   "title": "Domain"
                 },
-                "text": "Brainstorm Match"
+                "text": "General"
               },
               {
                 "id": "color_mm5fqavz",
-                "label": "Game Content",
-                "updated_at": "2026-10-28T09:05:21+00:00",
+                "label": "Monetization\\Data",
+                "updated_at": "2026-11-16T13:58:23+00:00",
                 "column": {
                   "id": "color_mm5fqavz",
                   "title": "Strategic Category"
                 },
-                "text": "Game Content"
+                "text": "Monetization\\Data"
               },
               {
                 "id": "color_mm5k7m7a",
                 "label": "Outstanding",
-                "updated_at": "2026-10-28T09:05:24+00:00",
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Outstanding"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3293256059",
-            "name": "Capibara in gold",
-            "parent_item": {
-              "id": "3291921464",
-              "name": "🎨Lucky Orders Mechanic - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Pending"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-10-28T09:05:17+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-10-19T10:34:23+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-10-28T09:05:19+00:00",
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Brainstorm Match"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Game Content",
-                "updated_at": "2026-10-28T09:05:21+00:00",
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Game Content"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Outstanding",
-                "updated_at": "2026-10-28T09:05:24+00:00",
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Outstanding"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3293258640",
-            "name": "Lucky orders received popup",
-            "parent_item": {
-              "id": "3291921464",
-              "name": "🎨Lucky Orders Mechanic - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Pending"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-10-28T09:05:17+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-10-19T10:33:06+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-10-28T09:05:19+00:00",
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Brainstorm Match"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Game Content",
-                "updated_at": "2026-10-28T09:05:21+00:00",
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Game Content"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Outstanding",
-                "updated_at": "2026-10-28T09:05:24+00:00",
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Outstanding"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3293268121",
-            "name": "+2 icon",
-            "parent_item": {
-              "id": "3291921464",
-              "name": "🎨Lucky Orders Mechanic - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Pending"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-10-28T09:05:17+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "No Effort",
-                "updated_at": "2026-10-19T10:35:56+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "No Effort"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-10-28T09:05:19+00:00",
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Brainstorm Match"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Game Content",
-                "updated_at": "2026-10-28T09:05:21+00:00",
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Game Content"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Outstanding",
-                "updated_at": "2026-10-28T09:05:24+00:00",
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Outstanding"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": "Katerina sayko"
-              }
-            ],
-            "subitems": []
-          },
-          {
-            "id": "3293274110",
-            "name": "gold frame design",
-            "parent_item": {
-              "id": "3291921464",
-              "name": "🎨Lucky Orders Mechanic - Design"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Pending",
-                "updated_at": null,
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Pending"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-10-28T09:05:17+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "xS",
-                "updated_at": "2026-10-19T10:35:35+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "xS"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-10-28T09:05:19+00:00",
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Brainstorm Match"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Game Content",
-                "updated_at": "2026-10-28T09:05:21+00:00",
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Game Content"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Outstanding",
-                "updated_at": "2026-10-28T09:05:24+00:00",
+                "updated_at": "2026-11-16T13:58:27+00:00",
                 "column": {
                   "id": "color_mm5k7m7a",
                   "title": "Sprint Goal"
@@ -1807,8 +1954,8 @@ export function getMondayDummyBoardItems() {
         ]
       },
       {
-        "id": "3332405718",
-        "name": "Facebook campaign by end of first week",
+        "id": "3361667240",
+        "name": "🎨Splash Screen",
         "column_values": [
           {
             "column": {
@@ -1819,18 +1966,18 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fb7mm",
-            "label": "Stuck",
-            "updated_at": "2026-11-26T09:03:59+00:00",
+            "label": "Pending",
+            "updated_at": null,
             "column": {
               "id": "color_mm5fb7mm",
               "title": "Planning Status"
             },
-            "text": "Stuck"
+            "text": "Pending"
           },
           {
             "id": "color_mm5fx8bd",
             "label": "Feature",
-            "updated_at": "2026-11-05T09:12:00+00:00",
+            "updated_at": "2026-11-16T14:04:58+00:00",
             "column": {
               "id": "color_mm5fx8bd",
               "title": "Issue Type"
@@ -1839,18 +1986,18 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fnp1x",
-            "label": "No Effort",
-            "updated_at": "2026-11-05T09:11:57+00:00",
+            "label": "M",
+            "updated_at": "2026-11-19T09:02:58+00:00",
             "column": {
               "id": "color_mm5fnp1x",
               "title": "Size Estimation"
             },
-            "text": "No Effort"
+            "text": "M"
           },
           {
             "id": "color_mm5fj7av",
             "label": "General",
-            "updated_at": "2026-11-05T09:12:03+00:00",
+            "updated_at": "2026-11-16T14:05:04+00:00",
             "column": {
               "id": "color_mm5fj7av",
               "title": "Domain"
@@ -1859,104 +2006,23 @@ export function getMondayDummyBoardItems() {
           },
           {
             "id": "color_mm5fqavz",
-            "label": "Monetization\\Data",
-            "updated_at": "2026-11-05T09:12:16+00:00",
+            "label": "Cosmetics",
+            "updated_at": "2026-11-16T14:05:06+00:00",
             "column": {
               "id": "color_mm5fqavz",
               "title": "Strategic Category"
             },
-            "text": "Monetization\\Data"
+            "text": "Cosmetics"
           },
           {
             "id": "color_mm5k7m7a",
-            "label": "Minimum",
-            "updated_at": "2026-11-05T09:12:19+00:00",
+            "label": "Outstanding",
+            "updated_at": "2026-11-16T14:05:09+00:00",
             "column": {
               "id": "color_mm5k7m7a",
               "title": "Sprint Goal"
             },
-            "text": "Minimum"
-          },
-          {
-            "column": {
-              "id": "person",
-              "title": "Assigned"
-            },
-            "text": "Dan Bouzaglo"
-          }
-        ],
-        "subitems": []
-      },
-      {
-        "id": "3361670687",
-        "name": "🎨Match Victory & End Screen Improvements",
-        "column_values": [
-          {
-            "column": {
-              "id": "subtasks_mkrmtgvm",
-              "title": "Subitems"
-            },
-            "text": null
-          },
-          {
-            "id": "color_mm5fb7mm",
-            "label": "Work In Progress",
-            "updated_at": "2026-11-26T17:56:07+00:00",
-            "column": {
-              "id": "color_mm5fb7mm",
-              "title": "Planning Status"
-            },
-            "text": "Work In Progress"
-          },
-          {
-            "id": "color_mm5fx8bd",
-            "label": "Feature",
-            "updated_at": "2026-11-16T14:02:22+00:00",
-            "column": {
-              "id": "color_mm5fx8bd",
-              "title": "Issue Type"
-            },
-            "text": "Feature"
-          },
-          {
-            "id": "color_mm5fnp1x",
-            "label": "S",
-            "updated_at": "2026-11-19T09:03:17+00:00",
-            "column": {
-              "id": "color_mm5fnp1x",
-              "title": "Size Estimation"
-            },
-            "text": "S"
-          },
-          {
-            "id": "color_mm5fj7av",
-            "label": "Brainstorm Match",
-            "updated_at": "2026-11-16T14:02:25+00:00",
-            "column": {
-              "id": "color_mm5fj7av",
-              "title": "Domain"
-            },
-            "text": "Brainstorm Match"
-          },
-          {
-            "id": "color_mm5fqavz",
-            "label": "Vision",
-            "updated_at": "2026-11-16T14:03:14+00:00",
-            "column": {
-              "id": "color_mm5fqavz",
-              "title": "Strategic Category"
-            },
-            "text": "Vision"
-          },
-          {
-            "id": "color_mm5k7m7a",
-            "label": "Target",
-            "updated_at": "2026-11-16T14:03:17+00:00",
-            "column": {
-              "id": "color_mm5k7m7a",
-              "title": "Sprint Goal"
-            },
-            "text": "Target"
+            "text": "Outstanding"
           },
           {
             "column": {
@@ -1966,97 +2032,12 @@ export function getMondayDummyBoardItems() {
             "text": "Katerina sayko"
           }
         ],
-        "subitems": [
-          {
-            "id": "3383183944",
-            "name": "Match Victory & End Screen Improvements",
-            "parent_item": {
-              "id": "3361670687",
-              "name": "🎨Match Victory & End Screen Improvements"
-            },
-            "column_values": [
-              {
-                "column": {
-                  "id": "subtasks_mkrmtgvm",
-                  "title": "Subitems"
-                },
-                "text": null
-              },
-              {
-                "id": "color_mm5fb7mm",
-                "label": "Work In Progress",
-                "updated_at": "2026-11-26T09:03:29+00:00",
-                "column": {
-                  "id": "color_mm5fb7mm",
-                  "title": "Planning Status"
-                },
-                "text": "Work In Progress"
-              },
-              {
-                "id": "color_mm5fx8bd",
-                "label": "Story",
-                "updated_at": "2026-11-24T15:33:00+00:00",
-                "column": {
-                  "id": "color_mm5fx8bd",
-                  "title": "Issue Type"
-                },
-                "text": "Story"
-              },
-              {
-                "id": "color_mm5fnp1x",
-                "label": "S",
-                "updated_at": "2026-11-24T15:33:04+00:00",
-                "column": {
-                  "id": "color_mm5fnp1x",
-                  "title": "Size Estimation"
-                },
-                "text": "S"
-              },
-              {
-                "id": "color_mm5fj7av",
-                "label": "Brainstorm Match",
-                "updated_at": "2026-11-24T15:33:08+00:00",
-                "column": {
-                  "id": "color_mm5fj7av",
-                  "title": "Domain"
-                },
-                "text": "Brainstorm Match"
-              },
-              {
-                "id": "color_mm5fqavz",
-                "label": "Vision",
-                "updated_at": "2026-11-24T15:33:11+00:00",
-                "column": {
-                  "id": "color_mm5fqavz",
-                  "title": "Strategic Category"
-                },
-                "text": "Vision"
-              },
-              {
-                "id": "color_mm5k7m7a",
-                "label": "Target",
-                "updated_at": "2026-11-24T15:33:14+00:00",
-                "column": {
-                  "id": "color_mm5k7m7a",
-                  "title": "Sprint Goal"
-                },
-                "text": "Target"
-              },
-              {
-                "column": {
-                  "id": "person",
-                  "title": "Assigned"
-                },
-                "text": ""
-              }
-            ],
-            "subitems": []
-          }
-        ]
+        "subitems": []
       }
     ]
   }
 }
+
 
   return res;
 }
