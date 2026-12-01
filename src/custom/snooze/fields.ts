@@ -14,4 +14,3 @@ export function initFieldsMap () {
   fieldsMap.set('color_mm5fnp1x', fieldsIDs.sizeEstimationID)
 }
 
-

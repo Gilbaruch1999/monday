@@ -60,7 +60,7 @@ export async function getItemsFromApp(curSprint: Sprint): Promise<boardItem[]> {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   boarddata?.items.forEach((item: { subitems: any[] }) => {
     const featureItem: boardItem = new boardItem(item);
-    if (featureItem.type == CustomIssueTypes.Level_1) {
+    if ((featureItem.type == CustomIssueTypes.Level_1)  || (featureItem.type == CustomIssueTypes.Bug)) {
       const tmpidx = itemIds.findIndex((x: string) => x == featureItem.id);
       if (tmpidx != -1) {
         // console.log("Setting sort order of item " + featureItem.title + " to " + tmpidx)
@@ -74,10 +74,10 @@ export async function getItemsFromApp(curSprint: Sprint): Promise<boardItem[]> {
     item.subitems.forEach((subItemElement: any) => {
       const subitem: boardItem = new boardItem(subItemElement);
       // console.log("Item type " + subitem.type)
-      if (subitem.type == CustomIssueTypes.Level_3) {
+       if ( ( subitem.type == CustomIssueTypes.Level_3) || ( subitem.type == CustomIssueTypes.Level_2)) {
         subitem.rootItemId = rootid;
-        subitem.goalCategory = featureItem.goalCategory;
       }
+
       ret_val.push(subitem);
     }); // end 2Nd level loop
   }); // end item loop
