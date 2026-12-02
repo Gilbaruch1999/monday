@@ -2,12 +2,12 @@
 <template>
   <v-container fluid class="ma-0">
 
-    <div v-if="showFeatures">
+    <div >
       <v-toolbar color="primary">
         <v-toolbar-title>{{ level1Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="featureList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
-        item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="featureRowClicked">
+      <v-data-table :items="level1List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+        item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="level1RowClicked">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->
           <v-progress-linear v-model="item.percentDone" height="25" style="color: blue; background-color: darkcyan">
@@ -22,12 +22,12 @@
       </v-data-table>
     </div>
 
-    <div v-if="showEpics">
+    <div v-if="showLevel2">
       <v-toolbar  class="mt-10" color="primary">
         <v-toolbar-title>{{ level2Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="epicList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
-        item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="epicRowClicked">
+      <v-data-table :items="level2List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+        item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="level2RowClicked">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->
           <v-progress-linear v-model="item.percentDone" height="25" style="color: blue; background-color: darkcyan">
@@ -42,11 +42,11 @@
       </v-data-table>
     </div>
 
-    <div v-if="showEpicDetails">
+    <div v-if="showLevel3">
       <v-toolbar  class="mt-10" color="primary">
         <v-toolbar-title>{{ level3Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="storyList" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+      <v-data-table :items="level3List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->
@@ -75,16 +75,19 @@ import { useSprintData } from "../stores/sprintData";
 import { getRowTableColorClass } from '@/custom/states';
 
 
-const showEpicDetails = ref(false)
+
 const level1Title = ref("Sprint " + CustomIssueTypes.Level_1 + 's')
 const level2Title = ref("Sprint " + CustomIssueTypes.Level_2 + 's')
 const level3Title = ref("Sprint " + CustomIssueTypes.Level_3 + 's')
-const featureList: Ref<boardItem[]> = ref([]);
-const epicList: Ref<boardItem[]> = ref([]);
-const lastEpicList: Ref<boardItem[]> = ref([]);
-const storyList: Ref<boardItem[]> = ref([]);
-const showEpics = ref(false)
-const showFeatures = ref(true)
+
+const level1List: Ref<boardItem[]> = ref([]);
+const level2List: Ref<boardItem[]> = ref([]);
+const level3List: Ref<boardItem[]> = ref([]);
+
+
+const showLevel2 = ref(false)
+const showLevel3 = ref(false)
+
 const sprintDataStore = useSprintData();
 
 const issuesheaders = [
@@ -108,19 +111,26 @@ const issuesheaders = [
 
 onMounted(async () => {
   //console.log("On mounted burndown ")
-  getItems()
+
+  getLevel1Items()
+
 
 
 })
 
 
-function getItems() {
+function getLevel1Items()
+{
+    level1List.value = sprintDataStore.getsprintData().filter(x => ((x.type == CustomIssueTypes.Level_1) || (x.type == CustomIssueTypes.Bug))).sort((a, b) => a.sortOrder - b.sortOrder)
 
+}
 
-  storyList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_3))
-  epicList.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_2))
-  featureList.value = sprintDataStore.getsprintData().filter(x => ((x.type == CustomIssueTypes.Level_1) || (x.type == CustomIssueTypes.Bug))).sort((a, b) => a.sortOrder - b.sortOrder)
-  lastEpicList.value = epicList.value
+function getLevel2Items() {
+
+  //level3List.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_3))
+  //level2List.value = sprintDataStore.getsprintData().filter(x => (x.type == CustomIssueTypes.Level_2))
+  level1List.value = sprintDataStore.getsprintData().filter(x => ((x.type == CustomIssueTypes.Level_1) || (x.type == CustomIssueTypes.Bug))).sort((a, b) => a.sortOrder - b.sortOrder)
+
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -131,27 +141,27 @@ function rowProps(data: any) {
 
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-function featureRowClicked(event: any, row: any) {
-  if (showEpics.value == true) {
-    showEpics.value = false;
-    showEpicDetails.value = false;
+function level1RowClicked(event: any, row: any) {
+  if (showLevel2.value == true) {
+    showLevel2.value = false;
+    showLevel3.value = false;
     level2Title.value = "Sprint " + CustomIssueTypes.Level_2 + 's'
-    getItems()
+    getLevel2Items()
   }
   else {
-    showEpics.value = true;
-    level2Title.value = "Children of " + CustomIssueTypes.Level_1 + " " + row.item.title
-    featureList.value = sprintDataStore.getsprintData().filter(x => x.id == row.item.id)
-    epicList.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
-
+    showLevel2.value = true;
+    level2Title.value = "Children of " + row.item.type + " " + row.item.title
+    level1List.value = sprintDataStore.getsprintData().filter(x => x.id == row.item.id)
+    level2List.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
   }
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-function epicRowClicked(event: any, row: any) {
-  showEpicDetails.value = true;
-  level3Title.value = "childrent of " + CustomIssueTypes.Level_2 + " " + row.item.title
-  storyList.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
+function level2RowClicked(event: any, row: any) {
+  //console.log("Row " +  JSON.stringify(row))
+  showLevel3.value = true;
+  level3Title.value = "childrent of " + row.item.type + " " + row.item.title
+  level3List.value = sprintDataStore.getsprintData().filter(x => x.parent == row.item.id)
 }
 
 
@@ -159,7 +169,9 @@ watch(
   () => sprintDataStore.getsprintData(),
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   (newValue, oldValue) => {
-    getItems()
+    getLevel1Items()
+    showLevel2.value = false
+    showLevel3.value = false
 
   }
 );
