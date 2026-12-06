@@ -2,7 +2,8 @@
 <template>
 
   <v-toolbar class="mt-7" :title="toolBarTitle" color="primary">
-    <v-checkbox v-model="detailedgrpah" class="mt-6" label="detailed" @update:model-value="onDetaileGraphChanged()"></v-checkbox>
+    <v-checkbox v-model="detailedgrpah" class="mt-6" label="detailed"
+      @update:model-value="onDetaileGraphChanged()"></v-checkbox>
     <v-radio-group v-model="graphType" inline @update:model-value="graphTypeChanged()">
       <v-radio class="mt-6" label="BurnDown" value="BurnDown"></v-radio>
       <v-radio class="mt-6" label="BurnUp" value="BurnUp"></v-radio>
@@ -85,7 +86,7 @@ const actualValues: Ref<number[]> = ref([]);
 const burnUpValues: Ref<number[]> = ref([]);
 const burnUpGoals: Ref<number[]> = ref([]);
 const deltaValues: Ref<number[]> = ref([]);
-const dataLabels : Ref<string[]> = ref([]);
+const dataLabels: Ref<string[]> = ref([]);
 const idealcolor = "rgb(0,255,0)"
 const actualcolor = "rgb(255,165,0)"
 const deltacolor = "rgb(255,0,0)"
@@ -284,15 +285,16 @@ const lineChartOptions = computed<ChartOptions<"line">>(() => ({
 
 onMounted(async () => {
   //console.log("On mounted burndown ")
-  graphType.value = props.graphTypeProp
-  detailedgrpah.value = props.graphDetailedProp
-  filterByName.value = false
+
   initData()
 
 
 })
 
 function initData() {
+  graphType.value = props.graphTypeProp
+  detailedgrpah.value = props.graphDetailedProp
+  filterByName.value = false
   itemsList.value = sprintDataStore.getsprintData()
   curSprint.value = sprintDataStore.getCursprintConfig()
   //console.log("burndown Current sprint " + JSON.stringify(curSprint.value))
@@ -342,7 +344,7 @@ function prepareGraph() {
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const [targettot, targetdone, targetPred] = calcPredicatbility("Target")
   targetPredictability.value = targetPred
-   // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const [outtot, outdone, outPred] = calcPredicatbility("Outstanding")
   outstandingPredictability.value = outPred
   const retro: retroData = new retroData()
@@ -391,9 +393,9 @@ function prepareGraph() {
 }
 
 function calcPredicatbility(goalCategory: string): [number, number, string] {
-  let pred : string;
+  let pred: string;
   let total: number
-  let done : number
+  let done: number
   let arr = itemsList.value.filter(x => ((x.status != 'Removed') && x.doneInCurrentSprint))
   //console.log("Goal category " + goalCategory)
   if (goalCategory != "All") {
@@ -402,7 +404,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
   }
 
   if (detailedgrpah.value) {
-    arr = arr.filter(x => (x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug) || ((x.type ==  CustomIssueTypes.Level_2) && x.numOfSubitems == 0) || ((x.type == CustomIssueTypes.Level_1) && x.numOfSubitems == 0))
+    arr = arr.filter(x => (x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug) || ((x.type == CustomIssueTypes.Level_2) && x.numOfSubitems == 0) || ((x.type == CustomIssueTypes.Level_1) && x.numOfSubitems == 0))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);
@@ -412,7 +414,7 @@ function calcPredicatbility(goalCategory: string): [number, number, string] {
 
   }
   else {
-    arr = arr.filter(x => ((x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug) ))
+    arr = arr.filter(x => ((x.type == CustomIssueTypes.Level_3) || (x.type == CustomIssueTypes.Bug)))
     total = arr.reduce((accumulator, object) => {
       return accumulator + object.storyPoints;
     }, 0);
@@ -518,7 +520,7 @@ watch(
 
 watch(
   () => userStore.getCurrentUser(),
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   (newValue, oldValue) => {
     filterByName.value = true
     initData();

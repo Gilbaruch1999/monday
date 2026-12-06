@@ -44,7 +44,7 @@ const poImage = [
   { src: "outstanding.jpeg", text: "Excited", color: "#F48FB1" },
 ]
 
-const itemType = ref(CustomIssueTypes.Level_3)
+const itemType = ref(CustomIssueTypes.Level_1)
 
 const poImageSrc = ref("")
 const poImageColor = ref("")

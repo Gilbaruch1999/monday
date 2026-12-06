@@ -54,6 +54,22 @@ export function getMondayDummySprintsConfig(): Sprint[] {
         createDateFromLocalText("4.12.2026"),
       ],
     },
+    {
+      name: "Sprint 55",
+      duration: 14,
+      startDate: createDateFromLocalText("6.12.2026"),
+      orgName: "Sprint 53",
+      boardid: "1647137427",
+      groupid: "group_mm88wsyy",
+      workingDays: 10,
+      type: sprintType.execution,
+      nonWorkingDays: [
+        createDateFromLocalText("12.12.2026"),
+        createDateFromLocalText("13.12.2026"),
+        createDateFromLocalText("19.12.2026"),
+        createDateFromLocalText("20.12.2026"),
+      ],
+    },
   ];
 
   return dummySprints;
