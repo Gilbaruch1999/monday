@@ -507,10 +507,10 @@ function graphTypeChanged() {
 
 
 watch(
-  () => sprintDataStore.getsprintData(),
+  () => sprintDataStore.getCursprintConfig().name,
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   (newValue, oldValue) => {
-    console.log("Sprint data changed ")
+    console.log("Burndown page Sprint data changed !!!!!!" + JSON.stringify(newValue))
     initData();
 
   }, { deep: true }

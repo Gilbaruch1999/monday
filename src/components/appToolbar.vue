@@ -195,8 +195,8 @@ async function sprintChanged(item: Sprint) {
     curSprint = sprintDataStore.getsprintList()[index]
     toolbarTitle.value = curSprint.name + ' status'
     await getAllSprintItems(curSprint)
-    sprintDataStore.setCursprintConfig(curSprint)
     sprintDataStore.setsprintData(itemsList.value)
+    sprintDataStore.setCursprintConfig(curSprint)
 
   }
   toolbarTitle.value = sprintDataStore.getAppContext().boardDisplayName + ' ' + curSprint.name + ' progress status'
