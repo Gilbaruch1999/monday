@@ -22,6 +22,8 @@
     "chartjs-plugin-datalabels": "^2.2.0",
     "eslint-plugin-vue": "^10.12.1",
     "eslint-plugin-vuetify": "^2.7.3",
+    "html-to-image": "^1.11.13",
+    "jspdf": "^4.2.1",
     "monday-sdk-js": "^0.5.6",
     "pinia": "^3.0.3",
     "vue": "^3.5.17",
@@ -46,6 +48,7 @@
     "vue-router": "^4.5.1"
   },
   "allowScripts": {
-    "esbuild@0.25.8": true
+    "esbuild@0.25.8": true,
+    "core-js@3.51.0": true
   }
 }

@@ -8,6 +8,7 @@
       <v-radio class="mt-6" label="BurnDown" value="BurnDown"></v-radio>
       <v-radio class="mt-6" label="BurnUp" value="BurnUp"></v-radio>
       <v-radio class="mt-6" label="Delta" value="Delta"></v-radio>
+      <v-radio class="mt-6" label="All" value="All"></v-radio>
     </v-radio-group>
   </v-toolbar>
   <div class="mx-4" style="display: flex; justify-content: center">
@@ -38,14 +39,14 @@
       </v-card>
     </v-row>
   </div>
-  <div v-if="graphType == 'BurnDown'">
-    <LineChart :chart-data="graphData" :options="lineChartOptions" />
+  <div v-if="((graphType == 'BurnDown') || (graphType == 'All'))">
+    <LineChart ref="burndownChartRef" :chart-data="graphData" :options="lineChartOptions" />
   </div>
-  <div v-if="graphType == 'Delta'">
-    <LineChart :chart-data="deltaGraphData" :options="lineChartOptions" />
+  <div v-if="((graphType == 'Delta') || (graphType == 'All'))">
+    <LineChart ref="deltaChartRef" :chart-data="deltaGraphData" :options="lineChartOptions" />
   </div>
-  <div v-if="graphType == 'BurnUp'">
-    <LineChart :chart-data="burnUpGraphData" :options="BurnUpChartOptions" />
+  <div v-if="((graphType == 'BurnUp') || (graphType == 'All'))">
+    <LineChart ref="burnUpChartRef" :chart-data="burnUpGraphData" :options="BurnUpChartOptions" />
   </div>
 </template>
 
@@ -62,7 +63,7 @@ import { retroData, useSprintData } from "../stores/sprintData";
 import { useUsersData } from "@/stores/usersData";
 import { Sprint } from "@/utils/sprintInfo";
 import { isDoneState } from "@/custom/states";
-
+import { jsPDF } from 'jspdf';
 
 
 
@@ -74,6 +75,10 @@ const props = defineProps({
   graphDetailedProp: {
     type: Boolean,
     default: true
+  },
+  generatePdf: {
+    type: Boolean,
+    default: false
   }
 });
 
@@ -110,6 +115,13 @@ const filterByName = ref(false)
 
 const toolBarTitle = ref("")
 const lineChartText = ref("BurnDown")
+const burndownChartRef = ref(null)
+const burnUpChartRef = ref(null)
+const deltaChartRef = ref(null)
+let chartInstance: string;
+
+
+
 const graphData = computed<ChartData<"line">>(() => ({
   labels: dataLabels.value,
   datasets: [
@@ -241,6 +253,13 @@ function getCompletedOnDate(index: number): boardItem[] {
 
 
 const BurnUpChartOptions = computed<ChartOptions<"line">>(() => ({
+  animation: {
+    onComplete: () => {
+      console.log('Chart finished rendering and animating');
+      if (props.generatePdf)
+        exportPDF()
+    }
+  },
   responsive: true,
   maintainAspectRatio: true,
   plugins: {
@@ -287,6 +306,7 @@ onMounted(async () => {
   //console.log("On mounted burndown ")
 
   initData()
+
 
 
 })
@@ -505,6 +525,42 @@ function graphTypeChanged() {
 
 }
 
+function exportPDF() {
+  const doc = new jsPDF({ orientation: 'landscape' });
+
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  chartInstance = (burndownChartRef as any).value?.chartInstance
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
+  const filename = curSprint.value.name + " burndown graphs" + '.pdf'
+  const sheader =  curSprint.value.name
+  let header = sheader + " BurnDown Grpah"
+  doc.text(header, 10, 8);
+  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
+
+  doc.addPage()
+  header = sheader + " BurnUp Grpah";
+  doc.text(header, 10, 8);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  chartInstance = (burnUpChartRef as any).value?.chartInstance
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
+  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
+
+
+  doc.addPage()
+  header = sheader + " Delta Grpah";
+  doc.text(header, 10, 8);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  chartInstance = (burnUpChartRef as any).value?.chartInstance
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
+  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
+
+  // 4. Trigger download
+  doc.save(filename);
+}
 
 watch(
   () => sprintDataStore.getCursprintConfig().name,
@@ -515,6 +571,7 @@ watch(
 
   }, { deep: true }
 );
+
 
 
 
