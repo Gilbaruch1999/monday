@@ -1,11 +1,5 @@
 <template>
   <v-container fluid>
-    <div class="d-flex justify-space-around align-center bg-grey-lighten-4">
-      <div class="ma-4">
-        <div class="text-subtitle-2"> {{ poImageText }} </div>
-        <v-img :aspect-ratio="1" :color="poImageColor" :src="poImageSrc" width="300"></v-img>
-      </div>
-    </div>
     <div>
       <v-toolbar color="primary" :title="pagetitle">
         <v-radio-group v-model="itemType" inline @update:model-value="itemTypeChanged()">

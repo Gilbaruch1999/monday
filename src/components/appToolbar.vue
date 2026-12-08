@@ -71,7 +71,7 @@ const itemsList: Ref<boardItem[]> = ref([])
 const sprintDataStore = useSprintData()
 const usersList: Ref<userData[]> = ref([])
 const currentUser: Ref<userData> = ref(new userData())
-const vBtnClass = 'mt-6 text-title-medium font-weight-bold'
+const vBtnClass = 'mt-6 text-title-medium font-weight-bold elevation-3'
 
 onMounted(async () => {
 

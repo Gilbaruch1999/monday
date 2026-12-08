@@ -1,7 +1,7 @@
 /* cspell:disable */
 <template>
 
-  <v-toolbar class="mt-7" :title="toolBarTitle" color="primary">
+  <v-toolbar  v-if="props.showVelocity" class="mt-7" :title="toolBarTitle" color="primary">
     <v-checkbox v-model="detailedgrpah" class="mt-6" label="detailed"
       @update:model-value="onDetaileGraphChanged()"></v-checkbox>
     <v-radio-group v-model="graphType" inline @update:model-value="graphTypeChanged()">
@@ -11,7 +11,7 @@
       <v-radio class="mt-6" label="All" value="All"></v-radio>
     </v-radio-group>
   </v-toolbar>
-  <div class="mx-4" style="display: flex; justify-content: center">
+  <div v-if="props.showVelocity" class="mx-4" style="display: flex; justify-content: center">
     <v-row>
       <v-card class="ma-4" color="primary">
         <v-card-title>Predictability </v-card-title>
@@ -40,13 +40,13 @@
     </v-row>
   </div>
   <div v-if="((graphType == 'BurnDown') || (graphType == 'All'))">
-    <LineChart ref="burndownChartRef" :chart-data="graphData" :options="lineChartOptions" />
+    <LineChart :chart-data="graphData" :options="lineChartOptions" />
   </div>
   <div v-if="((graphType == 'Delta') || (graphType == 'All'))">
-    <LineChart ref="deltaChartRef" :chart-data="deltaGraphData" :options="lineChartOptions" />
+    <LineChart :chart-data="deltaGraphData" :options="lineChartOptions" />
   </div>
   <div v-if="((graphType == 'BurnUp') || (graphType == 'All'))">
-    <LineChart ref="burnUpChartRef" :chart-data="burnUpGraphData" :options="BurnUpChartOptions" />
+    <LineChart :chart-data="burnUpGraphData" :options="BurnUpChartOptions" />
   </div>
 </template>
 
@@ -63,7 +63,6 @@ import { retroData, useSprintData } from "../stores/sprintData";
 import { useUsersData } from "@/stores/usersData";
 import { Sprint } from "@/utils/sprintInfo";
 import { isDoneState } from "@/custom/states";
-import { jsPDF } from 'jspdf';
 
 
 
@@ -76,9 +75,9 @@ const props = defineProps({
     type: Boolean,
     default: true
   },
-  generatePdf: {
+   showVelocity: {
     type: Boolean,
-    default: false
+    default: true
   }
 });
 
@@ -115,11 +114,6 @@ const filterByName = ref(false)
 
 const toolBarTitle = ref("")
 const lineChartText = ref("BurnDown")
-const burndownChartRef = ref(null)
-const burnUpChartRef = ref(null)
-const deltaChartRef = ref(null)
-let chartInstance: string;
-
 
 
 const graphData = computed<ChartData<"line">>(() => ({
@@ -253,13 +247,6 @@ function getCompletedOnDate(index: number): boardItem[] {
 
 
 const BurnUpChartOptions = computed<ChartOptions<"line">>(() => ({
-  animation: {
-    onComplete: () => {
-      console.log('Chart finished rendering and animating');
-      if (props.generatePdf)
-        exportPDF()
-    }
-  },
   responsive: true,
   maintainAspectRatio: true,
   plugins: {
@@ -370,6 +357,7 @@ function prepareGraph() {
   const retro: retroData = new retroData()
 
   retro.velocity = totalDonePoints.value
+  retro.committed = totalPoints.value
   retro.predictability = pred
   retro.minPredictability = minPred
   retro.targetPredictability = targetPred
@@ -523,43 +511,6 @@ function graphTypeChanged() {
 
   lineChartText.value = sprintDataStore.getAppContext().boardDisplayName + " Team " + curSprint.value.name + " " + graphType.value + " chart"
 
-}
-
-function exportPDF() {
-  const doc = new jsPDF({ orientation: 'landscape' });
-
-
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  chartInstance = (burndownChartRef as any).value?.chartInstance
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  let chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
-  const filename = curSprint.value.name + " burndown graphs" + '.pdf'
-  const sheader =  curSprint.value.name
-  let header = sheader + " BurnDown Grpah"
-  doc.text(header, 10, 8);
-  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
-
-  doc.addPage()
-  header = sheader + " BurnUp Grpah";
-  doc.text(header, 10, 8);
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  chartInstance = (burnUpChartRef as any).value?.chartInstance
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
-  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
-
-
-  doc.addPage()
-  header = sheader + " Delta Grpah";
-  doc.text(header, 10, 8);
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  chartInstance = (burnUpChartRef as any).value?.chartInstance
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  chartImage = (chartInstance as any).toBase64Image('image/png', 1.0);
-  doc.addImage(chartImage, 'PNG', 10, 10, 260, 130);
-
-  // 4. Trigger download
-  doc.save(filename);
 }
 
 watch(

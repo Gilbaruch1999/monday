@@ -244,7 +244,7 @@ const sprintDataStore = useSprintData();
 
 
 onMounted(async () => {
-  console.log("On mounted breakdown ")
+  //console.log("On mounted breakdown ")
   initData();
 
 })

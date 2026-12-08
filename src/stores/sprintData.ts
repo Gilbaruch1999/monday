@@ -8,6 +8,7 @@ import { ref, type Ref } from "vue";
 export class retroData
 {
   velocity : number = 0;
+  committed : number = 0;
   predictability : string = "";
   minPredictability : string = "";
   targetPredictability : string = "";
