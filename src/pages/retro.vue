@@ -35,7 +35,7 @@
     </div>
   </div>
   <div ref="capturePage2">
-    <SprintGoals></SprintGoals>
+    <SprintGoals :show-title="false"></SprintGoals>
   </div>
   <div ref="capturePage3">
     <Burndown :graph-type-prop="'All'" :graph-detailed-prop="true" :show-velocity="false">

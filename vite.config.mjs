@@ -46,6 +46,16 @@ export default defineConfig({
             if (id.includes('vuetify')) {
               return 'vuetify';
             }
+             if (id.includes('chart')) {
+              return 'charts';
+            }
+             if (id.includes('jspdf')) {
+              return 'jspdf';
+            }
+            if (id.includes('canvas')) {
+              return 'html2canvas';
+            }
+            
             // Pull Vue, Router, and Pinia out of vendor (~100-150 kB)
             if (
               id.includes('/vue/') ||

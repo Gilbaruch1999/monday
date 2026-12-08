@@ -1,6 +1,6 @@
 <template>
   <v-container fluid>
-    <div>
+    <div v-if="props.showTitle">
       <v-toolbar color="primary" :title="pagetitle">
         <v-radio-group v-model="itemType" inline @update:model-value="itemTypeChanged()">
           <v-radio class="mt-6" :label='CustomIssueTypes.Level_1' :value='CustomIssueTypes.Level_1'></v-radio>
@@ -8,6 +8,8 @@
           <v-radio class="mt-6" :label='CustomIssueTypes.Level_3' :value='CustomIssueTypes.Level_3'></v-radio>
         </v-radio-group>
       </v-toolbar>
+      </div>
+      <div>
       <v-card v-for="category in goalsCategory" :key="category.name" min-height="150" :color="category.color"
         class="my-2">
         <v-card-title class=""> {{ category.name }}</v-card-title>
@@ -46,6 +48,14 @@ const poImageText = ref("")
 const boardItems: Ref<boardItem[]> = ref([]);
 const sprintDataStore = useSprintData();
 const pagetitle = ref("")
+
+
+const props = defineProps({
+    showTitle: {
+    type: Boolean,
+    default: true
+  }
+});
 
 onMounted(() => {
 
