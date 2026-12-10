@@ -1,9 +1,9 @@
-export class historyGraphData {
+/*export class historyGraphData {
     boardid: string = ""
     dataLabels: string[] = [];
     velocity: number[] =  [];
     predictability: number[] =  [];
-}
+}*/
 
 export class sprintHistory
 {

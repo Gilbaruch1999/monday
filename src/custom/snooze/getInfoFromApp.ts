@@ -230,7 +230,7 @@ export async function getSprintConfiguration(
           newSprint.groupid = id;
           newSprint.orgName = title;
           newSprint.name = title;
-          console.log("Found new sprint !!!!!! " + JSON.stringify(newSprint));
+          //console.log("Found new sprint !!!!!! " + JSON.stringify(newSprint));
           ret_val.push(newSprint);
         }
       });

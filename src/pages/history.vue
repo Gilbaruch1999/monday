@@ -1,6 +1,8 @@
 /* cspell:disable */
 <template>
-  <v-toolbar class="mt-6" color="primary" :title="toolBarTitle">
+  <v-toolbar v-if="props.editHistoryProps" class="mt-6" color="primary" :title="toolBarTitle">
+    <v-btn class="ma-4 elevation-3" :disabled="false" @click="updateToStore()">Save to store</v-btn>
+    <v-btn class="ma-4 elevation-3" @click="AddHistoryItem()">Add </v-btn>
   </v-toolbar>
 
   <div class="mx-6">
@@ -11,11 +13,6 @@
     <LineChart :chart-data="predData" :options="predChartOptions" />
   </div>
 
-  <div v-if="props.editHistoryProps" align="center">
-    <v-btn class="ma-4" color="orange" @click="updateToStore()">Save to store</v-btn>
-    <v-btn class="ma-4" color="orange" @click="AddHistoryItem()">Add </v-btn>
-  </div>
-
   <v-container v-if="props.editHistoryProps" fluid>
     <v-data-table class="datatable" density="compact" :headers="sprintHeaders" hide-default-footer item-key="name"
       :items="historyList" items-per-page="60">
@@ -23,7 +20,6 @@
         <v-icon class="mr-2" color="blue" size="small" @click="editHistory(item)">
           mdi-pencil
         </v-icon>
-
         <v-icon class="mr-2" color="red" size="small" @click="deleteHistory(item)">
           mdi-delete
         </v-icon>
@@ -238,7 +234,7 @@ function initData() {
   sprintRetroData.value = sprintDataStore.getRetroInfo()
   velocityLable.value = "Velocity"
   velocityChartText.value = sprintDataStore.getAppContext().boardDisplayName + " Team " + "Velocity History"
-  predChartText.value = sprintDataStore.getAppContext().boardDisplayName  + " Team " + "Predictability History"
+  predChartText.value = sprintDataStore.getAppContext().boardDisplayName + " Team " + "Predictability History"
   predLable.value = "Predictability"
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   historyList.value.forEach((element: any) => {

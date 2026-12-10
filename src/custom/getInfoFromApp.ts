@@ -21,7 +21,7 @@ import { BoardViewContext } from "@/monday/mondayAppInterface";
 import { appContext, boardConfig } from "@/utils/boardCfg";
 import { userData } from "@/utils/users";
 import { getMondayDummyUsers } from "@/monday/mondayDummyUsers";
-import { getMondayDummySprintsConfig } from "@/monday/mondayDummyStorage";
+import { getMondayDummyHistory, getMondayDummySprintsConfig } from "@/monday/mondayDummyStorage";
 const apiClient = new SeamlessApiClient();
 
 /*
@@ -98,7 +98,7 @@ export async function getAppHistoryData(): Promise<sprintHistory[]> {
   if (isApiResponseValid(res)) {
     history = JSON.parse(res.data.value);
   } else {
-    return [];
+    return getMondayDummyHistory();
   }
   // console.log("History from storage  " + JSON.stringify(history))
   return history;
