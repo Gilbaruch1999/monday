@@ -5,6 +5,7 @@
     <v-btn :class="vBtnClass" @click="$router.push('/burndown')">BurnDown</v-btn>
     <v-btn :class="vBtnClass" @click="$router.push('/sprintTable')">Sprint items</v-btn>
     <v-btn :class="vBtnClass" @click="$router.push('/sprintGoals')">Goals</v-btn>
+    <v-btn :class="vBtnClass" @click="$router.push('/plan')">Plan</v-btn>
     <v-btn :class="vBtnClass" @click="$router.push('/breakdown')">BreakDown pie</v-btn>
     <v-btn :class="vBtnClass" @click="$router.push('/kanban')">Kanban</v-btn>
     <v-btn :class="vBtnClass" @click="$router.push('/history')">History</v-btn>

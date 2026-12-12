@@ -6,7 +6,7 @@
       <v-toolbar color="primary">
         <v-toolbar-title>{{ level1Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="level1List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+      <v-data-table :items="level1List" items-per-page="60" class="datatable" hide-default-footer density="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="level1RowClicked">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->
@@ -26,7 +26,7 @@
       <v-toolbar  class="mt-10" color="primary">
         <v-toolbar-title>{{ level2Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="level2List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+      <v-data-table :items="level2List" items-per-page="60" class="datatable" hide-default-footer density="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps" @click:row="level2RowClicked">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->
@@ -46,7 +46,7 @@
       <v-toolbar  class="mt-10" color="primary">
         <v-toolbar-title>{{ level3Title }}</v-toolbar-title>
       </v-toolbar>
-      <v-data-table :items="level3List" items-per-page="60" class="datatable" hide-default-footer desity="compact"
+      <v-data-table :items="level3List" items-per-page="60" class="datatable" hide-default-footer density="compact"
         item-key="id" :headers="issuesheaders" :row-props="rowProps">
         <template #item.percentDone="{ item }">
           <!-- @vue-ignore -->

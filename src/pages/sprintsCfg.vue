@@ -11,10 +11,10 @@
             @update:model-value="nameChangeCliked()"> </v-text-field>
         </v-row>
       </v-form>
-      <template #actions>
-        <v-btn :disabled="!boardChanged" class="ms-auto bg-orange" text="Update" @click="updateBoardConfig()"></v-btn>
-        <v-btn class="ms-auto" text="Cancel" @click="cancelUpdateBoardCfg()"></v-btn>
-      </template>
+      <v-card-actions class="justify-center">
+        <v-btn :disabled="!boardChanged" class="bg-orange" text="Update" @click="updateBoardConfig()"></v-btn>
+        <v-btn text="Cancel" @click="cancelUpdateBoardCfg()"></v-btn>
+     </v-card-actions>
     </v-card>
 
     <v-data-table items-per-page="60" class="datatable" hide-default-footer density="compact" item-key="name"
